@@ -8,22 +8,20 @@
 
 **The Watch** is an 80-second, first-person telling of Luke 2:8–16. We built the hills, village and shelter in Blender, then followed one shepherd from the flock to a stranger’s doorway. This kit lets you borrow a single prop, study the camera or stage a different story in the same village.
 
-## Try five models now
+## Production files
+
+| [Download v0.2.0](https://github.com/mujian0086/onebible-scene-kit/releases/tag/v0.2.0) | What opens in Blender 5.3 |
+| --- | --- |
+| [**Starter.blend**](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/Starter.blend) · 108 MiB | Twelve movable models, including the family, a sheep, a lamp and the manger. Press **Home** to frame them all. |
+| [**The-Watch.blend**](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/The-Watch.blend) · 695 MiB | The full location, packed textures, lighting and animated 28 mm camera. Press **Numpad 0** for the shepherd’s view. |
+
+Both files open without add-ons. The Git repository contains the production tools, documentation and catalogue. To use the tools, put both downloaded files in `models/` and run `python tools/verify.py`. [Setup and rendering](docs/render.md) · [Test record](docs/checks.md)
+
+## Lightweight study · five stone pieces
 
 [**Download Stone-study.blend · 649 KiB**](https://github.com/mujian0086/onebible-scene-kit/raw/refs/heads/main/examples/Stone-study.blend) · [License](LICENSE)
 
 Open the file in Blender 5.3 and press **Home**. This standalone study contains the trough, threshold, courtyard wall and two low wall sections with simplified geometry and procedural materials. Use it for blocking and scale tests. The gallery below shows the production assets.
-
-## Production files
-
-**Upload pending.** The two larger files are still being prepared for GitHub Releases. The study above and the production notes are available now.
-
-| Planned files on [Releases](https://github.com/mujian0086/onebible-scene-kit/releases) | What opens in Blender 5.3 |
-| --- | --- |
-| **Starter.blend** · 108 MiB | Twelve movable models, including the family, a sheep, a lamp and the manger. Press **Home** to frame them all. |
-| **The-Watch.blend** · 695 MiB | The full location, packed textures, lighting and animated 28 mm camera. Press **Numpad 0** for the shepherd’s view. |
-
-Both files open without add-ons. The Git repository contains the production tools, documentation and catalogue. To use the tools, put both downloaded files in `models/` and run `python tools/verify.py`. [Setup and rendering](docs/render.md) · [Test record](docs/checks.md)
 
 ## Inside the scene
 
