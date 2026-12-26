@@ -1,10 +1,22 @@
-# OneBible Scene Kit
+# OneBible · Scene Kit
 
-**[中文](README.zh-CN.md) · [Downloads](https://github.com/mujian0086/onebible-scene-kit/releases) · [Asset index](catalog/collections.csv) · [Workflow](docs/workflow.md) · [Licenses](RIGHTS.md)**
+**[中文](README.zh-CN.md) · [Search 407 collections](catalog/library.csv) · [Downloads](https://github.com/mujian0086/onebible-scene-kit/releases) · [Filmmaking workflow](docs/workflow.md) · [Credits](RIGHTS.md)**
+
+OneBible brings together **Bible reading** and **cinematic visualization**. A reading app is planned. This repository is the filmmaking library, with editable Blender locations, props, cameras and production notes organized by passage.
+
+| [Egypt · Genesis 41:47–57](egypt/README.md) | [Bethlehem · Luke 2:8–16](#the-watch) |
+| --- | --- |
+| [![A grain boat on the Nile](egypt/upriver.jpg)](egypt/README.md) | [![Moonlit Bethlehem](previews/1105.jpg)](#the-watch) |
+| One town in plenty and famine. 6 scenes, 14 libraries and 225 collections. | The shepherd’s route from field to shelter. 182 reusable collections and an animated camera. |
+| [**Egypt ZIP · 1.13 GB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/egypt-v0.1.0/Egypt-Genesis41.zip) · [Camera list](egypt/cameras.csv) · [Credits](egypt/RIGHTS.md) | [**The Watch · 695 MiB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/The-Watch.blend) · [Starter · 108 MiB](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/Starter.blend) |
+
+**Find one prop.** Search the [combined index](catalog/library.csv) or open `Library.html` locally after [downloading the repository](https://github.com/mujian0086/onebible-scene-kit/archive/refs/heads/main.zip). Look up “clay jar” to compare both locations. Download the matching pack above. In Blender 5.3 choose **File → Append → the listed .blend → Collection**. Extract Egypt in full first. Counts include variants and repeated placements.
+
+[How to add a location](CONTRIBUTING.md) · [Passage index for software](library.json) · [Egypt setup and previews](egypt/README.md)
+
+## The Watch
 
 *What would you have seen as a shepherd outside Bethlehem that night?*
-
-![A shepherd looks down a moonlit lane in Bethlehem](previews/1105.jpg)
 
 **The Watch** is an 80-second, first-person telling of Luke 2:8–16. We built the hills, village and shelter in Blender, then followed one shepherd from the flock to a stranger’s doorway. This kit lets you borrow a single prop, study the camera or stage a different story in the same village.
 

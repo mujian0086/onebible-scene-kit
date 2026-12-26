@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OneBible · Scene Kit / 素材库</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1140px;color:#252922;background:#f8f6ef;font:16px/1.55 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5em}header strong{letter-spacing:.17em}a{color:#385346;text-underline-offset:4px}
+h1{font:normal clamp(32px,5vw,60px)/1.2 Georgia,serif;margin:.55em 0}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.2em}
+nav a{text-decoration:none}nav a:hover b{text-decoration:underline}img{display:block;width:100%;aspect-ratio:2.65;object-fit:cover;margin-bottom:.55em;border-radius:3px}small{display:block;color:#575d53}
+section{position:sticky;top:0;background:#f8f6ef;padding:1em 0 .75em;border-bottom:2px solid #204235;display:flex;align-items:center;gap:.6em;flex-wrap:wrap}
+input,select{color:inherit;font:inherit;padding:.6em;background:white;border:1px solid #acb2a9;border-radius:4px;max-width:100%}input{flex:1;min-width:min(16em,100%)}output{font-weight:600}
+article{padding:.85em 0;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:.4em;overflow-wrap:anywhere;border-bottom:1px solid #cfd0c6}
+article b{white-space:pre-wrap}code{font:14px/1.6 monospace}article span{font-size:14px}
+@media(max-width:650px){article{grid-template-columns:1fr;gap:.1em}nav{grid-template-columns:1fr 1fr}nav b{display:block}img{aspect-ratio:1.65}small{font-size:12px}}
+</style>
+<header><strong>ONEBIBLE</strong><div><a href="README.md">Guide</a>　<a href="README.zh-CN.md">中文指南</a>　<a href="RIGHTS.md">Credits · 许可</a></div></header>
+<h1>Scene Kit · 影视素材库</h1>
+<nav><!--cards--></nav>
+<p>Click a still to download its pack. In Blender, use File → Append → .blend → Collection.<br>点击图片下载对应素材包。埃及包请先完整解压。按下方文件名和集合名追加素材。</p>
+<section><input type="search" id="q" aria-label="Find assets 搜索素材" placeholder="Search · 试试 陶罐 / sheep / NAV02">
+<select id="place" aria-label="Location 地点"><option value="">All places · 全部地点</option></select><output id="count" aria-live="polite"></output></section>
+<main></main>
+<script>
+const assets=/*data*/;
+const q=document.querySelector('#q'), place=document.querySelector('#place'), main=document.querySelector('main');
+for(const name of new Set(assets.map(a=>a.place))) place.add(new Option(name,name));
+const words=assets.map(a=>Object.values(a).join(' ').toLowerCase());
+function node(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
+function show(){
+  const terms=q.value.toLowerCase().trim().split(/\s+/);
+  const exact=assets.some(a=>a.collection.toLowerCase()===terms.join(' '));
+  const results=document.createDocumentFragment();let count=0;
+  assets.forEach((a,i)=>{
+    if(place.value && place.value!==a.place || (exact ? a.collection.toLowerCase()!==terms.join(' ') : terms.some(t=>!words[i].includes(t))))return;
+    const row=document.createElement('article'), name=node('b',a.collection), file=node('code',a.library);
+    const what=document.createElement('div'), where=document.createElement('div');
+    what.append(name,node('small',a.topic));where.append(file,node('small',a.place+' · '+a.release));
+    row.append(what,where,node('span',a.notes||a.id));results.append(row);count++;
+  });
+  main.replaceChildren(results);document.querySelector('#count').textContent=count+' / '+assets.length;
+}
+q.oninput=place.onchange=show;show();
+</script></html>

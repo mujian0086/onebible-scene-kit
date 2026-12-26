@@ -6,6 +6,12 @@ OneBible’s original models, scenes, animation, camera data, previews, guide ar
 
 OneBible 自制模型、布景、动画、相机数据、预览、示范编曲、文档、目录内容及模板采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。允许商用与改编。请署名 OneBible，保留来源和许可链接并注明改动。工具、笔记本代码和目录浏览程序适用 MIT，分发代码时请保留相应声明。第三方原始素材仍按各自条款使用。
 
+## Packs · 分场景署名
+
+[**Egypt · Genesis 41**](egypt/RIGHTS.md) · [Input ledger / 输入来源表](egypt/sources.csv). See the Egypt guide for the ZIP contents and reuse limits. 以下示例及明细对应《守夜》，埃及请使用上方的独立署名和来源表。
+
+### The Watch · 守夜
+
 > [The Watch](https://github.com/mujian0086/onebible-scene-kit) by OneBible · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Adapted for this production.
 
 Omit the last phrase for unmodified reuse. 直接使用原作时可去掉改编说明。

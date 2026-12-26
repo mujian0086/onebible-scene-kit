@@ -1,10 +1,22 @@
-# OneBible 场景库
+# OneBible · 影视场景库
 
-**[English](README.md) · [下载模型](https://github.com/mujian0086/onebible-scene-kit/releases) · [资产清单](catalog/collections.csv) · [制作流程](docs/01-制作流程.md) · [许可与来源](RIGHTS.md)**
+**[English](README.md) · [搜索 407 条素材记录](catalog/library.csv) · [下载](https://github.com/mujian0086/onebible-scene-kit/releases) · [影视制作流程](docs/01-制作流程.md) · [许可与来源](RIGHTS.md)**
+
+OneBible 有两个方向。**读经软件**正在规划中。**电影级可视化**从这里开始，按经文和地点积累可编辑的 Blender 场景、道具、机位和制作经验。
+
+| [埃及 · 创世记 41 章 47–57 节](egypt/README.md) | [伯利恒 · 路加福音 2 章 8–16 节](#守夜) |
+| --- | --- |
+| [![尼罗河上的粮船](egypt/upriver.jpg)](egypt/README.md) | [![月光下的伯利恒](previews/1105.jpg)](#守夜) |
+| 同一座河畔城镇的丰年与饥年。6 个场景、14 个源库、225 个集合。 | 从野地到马槽的牧人视角。182 个可复用集合和一条完整的摄影机动画。 |
+| [**埃及 ZIP · 1.13 GB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/egypt-v0.1.0/Egypt-Genesis41.zip) · [机位表](egypt/cameras.csv) · [署名](egypt/RIGHTS.md) | [**《守夜》整场 · 695 MiB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/The-Watch.blend) · [入门包 · 108 MiB](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/Starter.blend) |
+
+**想单独取一件道具？** 在[总目录](catalog/library.csv)搜“陶罐”，就能对比两地的造型。也可以[下载仓库](https://github.com/mujian0086/onebible-scene-kit/archive/refs/heads/main.zip)，解压后打开 `Library.html` 离线筛选。再从上表下载对应的模型包，埃及包要完整解压。在 Blender 5.3 中选择「文件 → 追加 → 清单里的 .blend 文件 → Collection」，按集合名取用。数量包含变体和重复摆放。
+
+[如何加入新场景](CONTRIBUTING.md) · [供软件读取的经文索引](library.json) · [埃及预览与使用方法](egypt/README.md)
+
+## 守夜
 
 *那一夜，如果你是伯利恒城外的牧人，会看见什么？*
-
-![从牧人的视角走进夜晚的伯利恒](previews/1105.jpg)
 
 《守夜》是一部 80 秒的第一人称短片，取材于《路加福音》2 章 8–16 节。我们用 Blender 搭起野地、村巷和马槽，跟着一位牧人走到陌生人家的门口。你可以只取走一盏油灯，也可以沿用整座村庄，拍自己的故事。
 

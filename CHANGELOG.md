@@ -1,3 +1,7 @@
+# egypt-v0.1.0 · Genesis 41
+
+Egypt joins the OneBible library with six staged scenes and fourteen Blender libraries. The public pack uses independently posed crowd figures. It includes the camera lists, source ledger, production studies and checksums. A shared index connects 225 Egypt and 182 Bethlehem collection entries to their source files and passages. The Watch files remain on v0.2.0.
+
 # v0.2.0 · The Watch
 
 The full N22 scene and a small starter library are now available side by side. This revision adds collection extraction, a searchable offline catalogue, image and model evidence, evaluated camera data, a clean startup check, shot and issue templates, render and grade tools, an optional notebook and a replacement timing mock-up.
