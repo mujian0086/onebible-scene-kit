@@ -7,3 +7,6 @@ __pycache__/
 .venv/
 renders/
 watch-output/
+
+!examples/Stone-study.blend
+previews/Timing-only.mp4

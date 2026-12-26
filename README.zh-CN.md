@@ -8,9 +8,17 @@
 
 《守夜》是一部 80 秒的第一人称短片，取材于《路加福音》2 章 8–16 节。我们用 Blender 搭起野地、村巷和马槽，跟着一位牧人走到陌生人家的门口。你可以只取走一盏油灯，也可以沿用整座村庄，拍自己的故事。
 
-## 从哪里开始
+## 先试五件石作
 
-| 在 [Releases](https://github.com/mujian0086/onebible-scene-kit/releases) 下载 | 用 Blender 5.3 打开 |
+[**直接下载 Stone-study.blend · 649 KiB**](https://github.com/mujian0086/onebible-scene-kit/raw/refs/heads/main/examples/Stone-study.blend) · [许可](LICENSE)
+
+用 Blender 5.3 打开，按 **Home** 显示全部。文件内有石槽、门槛、院墙与两段矮墙，采用简化网格和程序材质，适合试构图、核对尺寸。下方画廊展示的是制作版模型。
+
+## 完整工程
+
+**两个大型工程尚未上传到 GitHub Releases。** 上面的轻量模型与仓库内的制作资料已经可以使用。
+
+| [Releases](https://github.com/mujian0086/onebible-scene-kit/releases) 待上传文件 | 用 Blender 5.3 打开 |
 | --- | --- |
 | **Starter.blend** · 108 MiB | 12 件可移动模型，包含一家三口、羊、陶灯和石槽。按 **Home** 显示全部。 |
 | **The-Watch.blend** · 695 MiB | 整场布景、内嵌贴图、灯光与 28 mm 摄影机动画。按**小键盘 0** 进入牧人的视角。 |

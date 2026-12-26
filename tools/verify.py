@@ -8,6 +8,8 @@ def digest(p):
   for b in iter(lambda:f.read(4194304),b''):h.update(b)
  return h.hexdigest()
 rows=(root/'SHA256SUMS').read_text(encoding='utf8').splitlines()
+import sys
+if '--source-only' in sys.argv:rows=[r for r in rows if '  models/' not in r]
 for row in rows:
  h,name=row.split('  ',1)
  p=(root/name).resolve()

@@ -6,6 +6,8 @@ Use Blender **5.3.0**, Python 3.11 or 3.12 for post, and FFmpeg plus ffprobe wit
 
 ## 1 · Verify before editing
 
+For the source checkout and five-piece study alone, run `python tools/verify.py --source-only`. The commands below require both large production files in `models/`. 仅校验仓库和五件模型时，添加 `--source-only`。整场测试需另备两个制作版工程。
+
 ```sh
 python tools/verify.py
 python -m pip install -r requirements.txt
