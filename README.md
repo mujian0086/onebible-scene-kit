@@ -1,5 +1,9 @@
 # OneBible · Scene Kit
 
+**[Open the visual library ↗](https://mujian0086.github.io/onebible-scene-kit/?lang=en) · [Our vision](https://mujian0086.github.io/onebible-scene-kit/?lang=en#about) · [Contributors](CONTRIBUTORS.md) · [Feedback and collaboration](https://mujian0086.github.io/onebible-scene-kit/?lang=en#contact)**
+
+We hope that reading and creating together will foster understanding and unity among churches. We come from a Protestant background and aim for a neutral presentation in the Bible reader and the filmmaking library. Catholics, Orthodox Christians, Protestants, Jewish communities and everyone interested are welcome to use these resources in their own way. Please tell us what we have overlooked. We will respond and make needed changes as promptly as we can.
+
 **[中文](README.zh-CN.md) · [Search 407 collections](catalog/library.csv) · [Downloads](https://github.com/mujian0086/onebible-scene-kit/releases) · [Filmmaking workflow](docs/workflow.md) · [Credits](RIGHTS.md)**
 
 OneBible brings together **Bible reading** and **cinematic visualization**. A reading app is planned. This repository is the filmmaking library, with editable Blender locations, props, cameras and production notes organized by passage.

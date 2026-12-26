@@ -40,3 +40,9 @@ Excluded from this kit are old hidden relief figures and both supporting image f
 - MakeHuman 人物相关的 11 份网格、权重和变形资料已对照 MPFB2 官方仓库，另外 2 张皮肤及 2 份材质描述与官方系统包逐一匹配。这里按实际资产核对，未将社区所有上传内容推定成同一许可。
 - 图像共 105 个数据块、86 份不同的文件内容。同一图像可能由多个材质使用。提取后依然请附上本核查表。更换音轨、经文译本、字体或模型时重新核对发布范围。
 - 本包包含可编辑的三维场景和节奏示范，未分发原片人声、现场录音或成片总混。
+
+## Visual library · 可视化素材库
+
+The gallery draws from the two releases above. Model previews are studio renders. Scene images are production stills. The 23 downloadable libraries include nine groups extracted from The Watch and fourteen Egypt libraries, including [a grass material update](egypt/RIGHTS.md). Gallery code uses the MIT license. Original previews use CC BY 4.0.
+
+网页中 407 份模型集合配有独立棚拍预览，10 个场景视角使用制作期剧照。下载分为 9 个伯利恒源库和 14 个埃及源库。网页代码采用 MIT，原创预览图采用 CC BY 4.0。

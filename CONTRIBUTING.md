@@ -26,3 +26,18 @@ Read [the permissions record](RIGHTS.md) before circulating files. Open an issue
 5. Regenerate affected catalogues and digests. Record changes and known gaps. Keep old versions recoverable. Do not commit vendor caches, private paths, API responses, recordings of uncertain status or unlicensed art.
 
 Start from [the shot plan](templates/shot-plan.csv) and [the cue sheet](templates/cues.csv). Use a clean review branch. Bring changes back only after permission and review.
+
+## Gallery previews · 网页预览
+
+The gallery lives in docs/. The two commands below rebuild the sheets from the repository root. Use a separate staging directory outside the repository. For the updated grass, put the gallery release of Banks.blend in a working copy of Egypt-Genesis41/source/. Running the first command for all assets takes time. Append one collection code such as BOAT01 to limit it to a single test. Existing JPEG and JSON pairs are skipped.
+
+在仓库根目录操作。使用独立的暂存目录，埃及工作副本用网页发布的 Banks.blend。第一条命令可在末尾加 BOAT01 等编号，只试拍一个集合。第二条命令要求所有预览齐全。棚拍渲染只用于预览，不会保存修改到 Blender 源库。
+
+```sh
+blender -b --factory-startup --disable-autoexec -t 8 --python-exit-code 1 -P tools/gallery_render.py -- /path/to/The-Watch.blend /path/to/Egypt-Genesis41 /path/to/stage/stills
+python tools/gallery_index.py /path/to/stage
+```
+
+Review the framing for each variant. To override a shot, put the revised JPEG and JSON together in stage/revised. Refresh catalog/watch-packs.json and catalog/gallery-files.json when changing file assignments. A new location also needs a localized name, category and release mapping in the gallery. Confirm every download against its release digest before publishing.
+
+检查各变体的构图。如需重拍，将同名 JPEG 与 JSON 一并放入暂存目录的 revised 子目录。更新分包时同步检查文件映射与哈希。新地点还需要在网页中补充中英文名称、分类和发布链接。

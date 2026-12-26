@@ -1,3 +1,7 @@
+# library-v1 · Visual library
+
+Search 407 illustrated collections and 10 scene views. Download 23 themed Blender libraries or use the two original full releases. The gallery copy of Banks.blend restores the Bermuda grass alpha mask. Read the [vision](https://mujian0086.github.io/onebible-scene-kit/#about) and [contributor credits](CONTRIBUTORS.md).
+
 # egypt-v0.1.0 · Genesis 41
 
 Egypt joins the OneBible library with six staged scenes and fourteen Blender libraries. The public pack uses independently posed crowd figures. It includes the camera lists, source ledger, production studies and checksums. A shared index connects 225 Egypt and 182 Bethlehem collection entries to their source files and passages. The Watch files remain on v0.2.0.

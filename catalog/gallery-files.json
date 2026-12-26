@@ -1,0 +1,94 @@
+{
+  "Bakery.blend": {
+    "bytes": 72464402,
+    "sha256": "3ebf8e80c0a723cd22cd183fb826f395ad6477dcb290fc291647ffe542b8f2c1"
+  },
+  "Banks.blend": {
+    "bytes": 136835808,
+    "sha256": "8f0e578e2e72a47247e9cbf613c3ee8533e3c375ea6c2a1ddc7dcc28d487cbcd"
+  },
+  "Civic.blend": {
+    "bytes": 39642873,
+    "sha256": "eedd32c6b521e63b8bb587d6070639875890d780313bf71d74db1a0de21c8f14"
+  },
+  "Current.blend": {
+    "bytes": 77220543,
+    "sha256": "92a24b6e1f9be19e99a9f0620767940a17398f649755a0797bc227d889fb9a10"
+  },
+  "Egypt.blend": {
+    "bytes": 251835836,
+    "sha256": "5ab0c6c7942782a89f9059e8d781014d58daffe9a77a937e8de6a55f73055bd6"
+  },
+  "Floodplain.blend": {
+    "bytes": 27801755,
+    "sha256": "dc054b685b1b5ee10e32defc203f88c4cffae4d517fc473d15f75f855ea10da6"
+  },
+  "Gardens.blend": {
+    "bytes": 63828854,
+    "sha256": "e28d8133e73daa0e7eb6633235d628268df01ad7a2ca11cfca27f586e6b69865"
+  },
+  "Ground.blend": {
+    "bytes": 80544660,
+    "sha256": "7ee93332b5d75cf748d8e4712832afe57f1a27313b120693965d46f3f11e87a8"
+  },
+  "Houses.blend": {
+    "bytes": 50789123,
+    "sha256": "4d7cc2954f7d2e514d90a9441ec3617b3eece50cfd445dec45d6c63e20b8bf28"
+  },
+  "People.blend": {
+    "bytes": 68018824,
+    "sha256": "f3135c59836a1b7077688272199c0eb5e61d12fb9252e14b20e319d31c4bc9dd"
+  },
+  "Quay.blend": {
+    "bytes": 51317307,
+    "sha256": "376ad5170c5ed9241d8bb42517b9089ea60f97ab93e2d163cc119bcff581e3c9"
+  },
+  "Riverboats.blend": {
+    "bytes": 33590863,
+    "sha256": "7a40b6cfff4ac2a738bcf97353d0d9332eed28935281a476295eff7ad6cf6d67"
+  },
+  "Valley.blend": {
+    "bytes": 98803933,
+    "sha256": "819c568c1eb79350203f59117f8aa6b2346e351ed5941de312f2952618ea188c"
+  },
+  "Watch-Family.blend": {
+    "bytes": 24865659,
+    "sha256": "c282ab357bb92e8b6ef33ae40fa2d600ab0d3677f8ece3e23bea58761b19a8a6"
+  },
+  "Watch-Ground.blend": {
+    "bytes": 94930161,
+    "sha256": "3a36eda553f5d7a4849ed52a6f4fbea64a59df9cb74eee7c78b2819ffe3de894"
+  },
+  "Watch-Household.blend": {
+    "bytes": 56054226,
+    "sha256": "e54e1606d3a881f3cb0490c8753ef657eabcaf6ed3bcf27627b7627f345c0659"
+  },
+  "Watch-Masonry.blend": {
+    "bytes": 87330657,
+    "sha256": "4b549b14dce1977f9e57eccc0f0f1a71df537cfbbf8b33dfc44afc0b5602a543"
+  },
+  "Watch-Pottery.blend": {
+    "bytes": 23097804,
+    "sha256": "6ce02ef7c5464a349e18e60a7dfecb8913762bd76d557805adac163bbf370f96"
+  },
+  "Watch-Sheep-1.blend": {
+    "bytes": 197244077,
+    "sha256": "626878bc0045fbc88a57b32151b2210f95282ee199bdccaeb6776c1cb7c9b355"
+  },
+  "Watch-Sheep-2.blend": {
+    "bytes": 21640651,
+    "sha256": "10683cc796d296ee4eb7d6918510af1047dbadb86a8219f48a4119ed69975285"
+  },
+  "Watch-Sheep-3.blend": {
+    "bytes": 18050873,
+    "sha256": "938e8c5dcf41fd27876bf03de4caca2889104aa97a6328040fc14f6f790c256a"
+  },
+  "Watch-Sheep-4.blend": {
+    "bytes": 15289747,
+    "sha256": "34ad49cef34518e980635f5d73fcfa9034247bb537ef02d7b4ffa2d723173de5"
+  },
+  "Yards.blend": {
+    "bytes": 48058827,
+    "sha256": "f0673df99d7fa59642f1b6061648e3b4f2f409b5ca2b1aef5f519650df54222e"
+  }
+}

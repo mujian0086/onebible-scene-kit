@@ -1,5 +1,9 @@
 # OneBible · 影视场景库
 
+**[打开可视化素材库 ↗](https://mujian0086.github.io/onebible-scene-kit/?lang=zh) · [我们的主张](https://mujian0086.github.io/onebible-scene-kit/?lang=zh#about) · [贡献者](CONTRIBUTORS.md) · [反馈与合作](https://mujian0086.github.io/onebible-scene-kit/?lang=zh#contact)**
+
+我们盼望共同读经和创作能增进教会之间的理解与合一。我们从新教背景出发，在读经软件和影视素材中都尽量保持中立，欢迎天主教、东正教、各新教传统、犹太社群和所有感兴趣的朋友按自己的需要使用。若有疏漏，请告诉我们，我们会尽快回应并作出必要的调整。
+
 **[English](README.md) · [搜索 407 条素材记录](catalog/library.csv) · [下载](https://github.com/mujian0086/onebible-scene-kit/releases) · [影视制作流程](docs/01-制作流程.md) · [许可与来源](RIGHTS.md)**
 
 OneBible 有两个方向。**读经软件**正在规划中。**电影级可视化**从这里开始，按经文和地点积累可编辑的 Blender 场景、道具、机位和制作经验。
