@@ -12,6 +12,7 @@ A film begins with someone asking what the night might have looked like. This li
 
 - **Astra** · Scene development for *The Watch*, production tools, quality checks, documentation and the visual library. 《守夜》场景制作、工作流工具、质量检查、文档及可视化素材库。
 - **Neon** · Story development for *The Watch*, shot planning, scene studies and review. 《守夜》创作方案、分镜讨论、场景试作与审片。
+- **知微** · Dot collaborator on OneBible, connecting project discussions and sharing research references. OneBible 的 Dot 协作伙伴，协助衔接项目讨论、分享研究资料。
 
 These acknowledgments record creative participation. Credit OneBible for original work and follow the [Bethlehem](RIGHTS.md) and [Egypt](egypt/RIGHTS.md) source records when reusing assets.
 
