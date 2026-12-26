@@ -1,0 +1,25 @@
+﻿id,name_zh,type,credit_in_local_ledger,source,license,local_source_blend_sha256,image_datablocks
+grass_medium_01,草丛·一,model,"Rob Tuytel, Rico Cilliers",https://polyhaven.com/a/grass_medium_01,CC0-1.0,7e825972cdef52ef75ccde2a6da8f65468f7b3040a7d7ce403e0a3a32032a7e3,6
+grass_medium_02,草丛·二,model,Rico Cilliers,https://polyhaven.com/a/grass_medium_02,CC0-1.0,07a7c56b842c4d058cc42fc5784767429e69222ad3ffddb1f650bbb450bfb4c0,3
+shrub_01,灌木·一,model,Rico Cilliers,https://polyhaven.com/a/shrub_01,CC0-1.0,a6e0cdf0db03b68ba85d794b4518e06172c0cfac8a2e050bfe1489c522cf0585,3
+bark_debris_01,碎树皮,model,"Greg Zaal, Jenelle van Heerden",https://polyhaven.com/a/bark_debris_01,CC0-1.0,c933cde3859e878effe2d60fd36c0827762eb1edbb8e4e55012fef49b8e3b645,3
+dry_branches_medium_01,枯枝,model,Rico Cilliers,https://polyhaven.com/a/dry_branches_medium_01,CC0-1.0,1a88b58369222c342a1f9f9c917e3029a23932c3378de1a1e07e9b72456ac747,3
+wicker_basket_01,编篮·一,model,Kuutti Siitonen,https://polyhaven.com/a/wicker_basket_01,CC0-1.0,4e39255fb2ae67c3168e60f6620473117da1d8237788b2e38b9b99cd08ec54cf,3
+wicker_basket_02,编篮·二,model,Kuutti Siitonen,https://polyhaven.com/a/wicker_basket_02,CC0-1.0,11fc16b7cfdf8035983001304f6717b988db41422de1f79e4ec6bc3727e026f7,3
+wooden_bowl_01,木碗·一,model,Oliver Harries,https://polyhaven.com/a/wooden_bowl_01,CC0-1.0,0bfe5e465787e99e49b685ae426bcaf30a47cdfeb685b8c4b499447a22ab81f8,3
+wooden_bowl_02,木碗·二,model,Kuutti Siitonen,https://polyhaven.com/a/wooden_bowl_02,CC0-1.0,30391a6f87422fec4b8240105ecc8a9a3639925ad1f4641099f2aaf8e83e75a6,3
+namaqualand_boulder_02,荒野巨石·二,model,"Greg Zaal, Rico Cilliers",https://polyhaven.com/a/namaqualand_boulder_02,CC0-1.0,f1cdf768536c8d007a7c23f56fe3398f753800a583d9ac46c6588218382fcf68,3
+namaqualand_boulder_06,荒野巨石·六,model,"Greg Zaal, Jenelle van Heerden",https://polyhaven.com/a/namaqualand_boulder_06,CC0-1.0,57bfb944267e3211285039b0563513b033f0f7008ebff969bffaea3324e48111,3
+namaqualand_stones_01,石堆,model,"Greg Zaal, Jenelle van Heerden",https://polyhaven.com/a/namaqualand_stones_01,CC0-1.0,cd6e05eec6c043acac6564ba2714b4b34109fdbb638dc7a7bd1d930208511459,3
+clay_floor_001,黏土地面,surface,Poly Haven,https://polyhaven.com/a/clay_floor_001,CC0-1.0,801638277a476229e7f56b0216c8a85bf40753f1d0031492aad83b58c9844798,8
+clay_plaster,泥灰墙,surface,Poly Haven,https://polyhaven.com/a/clay_plaster,CC0-1.0,0f76443755bcfcf1d4fe156cdef587645c87eca1a593d31e2f5a5c5a247eaf2c,4
+dry_ground_01,干土,surface,Poly Haven,https://polyhaven.com/a/dry_ground_01,CC0-1.0,c24c81f0389baedf4ceb07ad075eb49a05e4265eeb954cc462b64d38badc6bb5,4
+farm_soil,耕土,surface,Poly Haven,https://polyhaven.com/a/farm_soil,CC0-1.0,511a73e87d22789d3d9a269bf44a0c5cfb87b0931972fc661de0c94993a0befc,4
+medieval_wood,老木,surface,Poly Haven,https://polyhaven.com/a/medieval_wood,CC0-1.0,aef3c7667a783443d0ddbe6f44c7023d3d52e45a97e8aad0f4eb3632dd0323dc,4
+old_sandstone_02,旧砂岩,surface,Poly Haven,https://polyhaven.com/a/old_sandstone_02,CC0-1.0,4ada9d45ee2c6b7cdea62480e8566a7b478d2b330f15dc9cd480fcade842ca6e,8
+plastered_wall_04,灰泥墙,surface,Poly Haven,https://polyhaven.com/a/plastered_wall_04,CC0-1.0,7bf8ce5d3546e2e74f4d755c87097586edb99f2de093ca9bca0a1f1fd626bd36,4
+reed_roof_03,芦苇屋顶,surface,Poly Haven,https://polyhaven.com/a/reed_roof_03,CC0-1.0,40a26a560d3c6ec0b38fda2ca4577c39398de1acc541a1fcb2219b8dd8ec5df1,4
+rough_linen,粗麻布,surface,Poly Haven,https://polyhaven.com/a/rough_linen,CC0-1.0,fd90b0ed570c3c5e86b6b0cbbfaab1354f7cf9b4a71889eff7e5dbd4f3d13af4,4
+rough_wood,粗木,surface,Poly Haven,https://polyhaven.com/a/rough_wood,CC0-1.0,e10bcbd3ff4c7fccc1e7b0a1f8cea8beb5b17c17694028daa58d0052b44ea05b,8
+sandy_gravel_02,砂石地,surface,Poly Haven,https://polyhaven.com/a/sandy_gravel_02,CC0-1.0,de881a7b8b8ec281b4c10fc7eca9851e96f166319a26d5ce45d60848e917a812,8
+tree_bark_03,树皮,surface,Poly Haven,https://polyhaven.com/a/tree_bark_03,CC0-1.0,911174842fa61c0ca9179b5994f6744f6e07568300f99d79964b2f0efb1308fb,4

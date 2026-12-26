@@ -1,0 +1,9 @@
+id,start_frame,end_frame_inclusive,subject,trigger,camera,reference_frame,acceptance
+01a,1,192,Flock,Ordinary night,Low drift,1,Readable silhouettes and contact
+01b,193,720,Light,Sheep react before observer,Gradual lift and recovery,236,No repeated return to the same view
+01c,721,864,Destination,Companion speaks,Settle on the way ahead,864,Direction remains legible
+02a,865,1380,Lane,Single location cut,Forward steps,1105,No unexplained glance
+02b,1381,1488,Doorway,Faint infant cue,Slow then turn,1446,Visible hesitation
+02c,1489,1680,Shelter,Recognition,Remain outside,1660,Three-dimensional silhouettes and linen
+02d,1681,1728,Last moving image,Quiet ending,Progressive frost in post,1728,No black cut
+POST,1729,1920,Verse,Hold image,No additional Blender frames,1728,Readable text

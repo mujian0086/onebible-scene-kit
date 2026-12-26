@@ -1,0 +1,9 @@
+*.blend
+*.blend[0-9]*
+*.zip
+*.wav
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+renders/
+watch-output/
