@@ -16,3 +16,7 @@ dialog{background:#fffefa;color:var(--ink);padding:0;border:none;border-radius:1
 
 @media(max-width:700px){nav{font-size:12px;letter-spacing:-.2px;gap:4px}nav a{text-align:center}#hero p{max-width:100%}}
 #hero p{text-wrap:balance}.controls{flex-wrap:wrap;gap:13px}.controls button[hidden]{display:none}.card .pic img{height:auto;aspect-ratio:4/3}
+
+.scroll-link{display:flex;align-items:center;gap:24px;margin:22px 0 0;background:#ede8df;color:#183e34;font-size:15px;padding:8px 22px;border-radius:10px;text-decoration:none;line-height:1.45}
+.scroll-link strong{font:600 21px Georgia,serif}.scroll-link b{font-size:24px;margin-left:auto}.scroll-link:hover strong{text-decoration:underline}.scroll-link img{object-fit:contain;flex:none}
+@media(max-width:600px){.scroll-link{padding:14px;gap:14px;font-size:13px}.scroll-link strong{font-size:18px}.scroll-link img{width:80px;height:auto}.scroll-link b{display:none}}

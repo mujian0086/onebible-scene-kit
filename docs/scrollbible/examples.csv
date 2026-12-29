@@ -1,0 +1,19 @@
+id,name,collection,instances,models,file
+SB03-team,Chariot and team,Pastures and processions,7,4,examples/SB03-team.glb
+SB03-court,Throne with lions,Pastures and processions,16,3,examples/SB03-court.glb
+SB03-entry,Bronze columns,Pastures and processions,4,2,examples/SB03-entry.glb
+SB04-raft,Timber raft,Woodlands and stonework,8,3,examples/SB04-raft.glb
+SB05-deep,Great fish and wake,Seafaring,4,4,examples/SB05-deep.glb
+SB05-storm,Breaking waves,Seafaring,3,3,examples/SB05-storm.glb
+SB05-ship,Merchant vessel,Seafaring,12,12,examples/SB05-ship.glb
+SB06-loss,Broken bronze,First Temple courtyard,13,5,examples/SB06-loss.glb
+SB06-oxen,The Sea on twelve oxen,First Temple courtyard,14,3,examples/SB06-oxen.glb
+SB06-basins,Basin stands,First Temple courtyard,16,5,examples/SB06-basins.glb
+SB07-stores,Treasury shelves,Courts of Susa,61,7,examples/SB07-stores.glb
+SB07-textiles,Curtain and rings,Courts of Susa,13,8,examples/SB07-textiles.glb
+SB07-register,Inventory racks,Courts of Susa,16,4,examples/SB07-register.glb
+SB08-pool,Spring from the rock,Springs and mines,15,6,examples/SB08-pool.glb
+SB08-drinking,At the stream,Springs and mines,6,6,examples/SB08-drinking.glb
+SB09-stones,Two tablets,Wilderness journeys,4,3,examples/SB09-stones.glb
+SB09-sign,Snake on the road,Wilderness journeys,5,5,examples/SB09-sign.glb
+SB10-gate,The colonnaded gateway,Second Temple gate court,67,13,examples/SB10-gate.glb

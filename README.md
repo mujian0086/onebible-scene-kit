@@ -1,5 +1,11 @@
 # OneBible · Scene Kit
 
+**[ScrollBible models](https://mujian0086.github.io/onebible-scene-kit/scrollbible/)** · [Download the GLBs](https://github.com/mujian0086/onebible-scene-kit/releases/download/scrollbible-models-v1.0.0/ScrollBible-Models-1.0.0.zip) · [Read Genesis 22](https://mujian0086.github.io/bible-visual-reader-site/) · [Illustrated Bible](https://github.com/mujian0086/onebible-illustrated)
+
+ScrollBible is the interactive scroll experience within OneBible. Its film and scroll artists share this library. Browse [234 model IDs with near and far meshes](docs/scrollbible/), including a pair of color variants, and 18 assembled examples. The earlier 407 Blender collections remain available below.
+
+[![Merchant vessel assembled from the ScrollBible seafaring collection](docs/scrollbible/images/SB05-ship.jpg)](https://mujian0086.github.io/onebible-scene-kit/scrollbible/)
+
 **[Open the visual library ↗](https://mujian0086.github.io/onebible-scene-kit/) · [Our vision](https://mujian0086.github.io/onebible-scene-kit/#about) · [Contributors](CONTRIBUTORS.md) · [Feedback and collaboration](https://mujian0086.github.io/onebible-scene-kit/#contact)**
 
 We hope that reading and creating together will foster understanding and unity among churches. We come from a Protestant background and aim for a neutral presentation in the Bible reader and the filmmaking library. Catholics, Orthodox Christians, Protestants, Jewish communities and everyone interested are welcome to use these resources in their own way. Please tell us what we have overlooked. We will respond and make needed changes as promptly as we can.

@@ -35,3 +35,7 @@ Excluded from this kit are old hidden relief figures and both supporting image f
 ## Visual library
 
 The gallery draws from the two releases above. Model previews are studio renders. Scene images are production stills. The 23 downloadable libraries include nine groups extracted from The Watch and fourteen Egypt libraries, including [a grass material update](egypt/RIGHTS.md). Gallery code uses the MIT license. Original previews use CC BY 4.0.
+
+## ScrollBible models 1.0
+
+OneBible created the model geometry, texture atlas and assembly layouts in this release. [Models and previews](docs/scrollbible/) use CC BY 4.0. The gallery code uses MIT. See the [catalog](docs/scrollbible/catalog.csv) for item credits. The release contains separately packaged GLBs without third-party models, character rigs, book text or reference images.
