@@ -3,8 +3,8 @@
   "packs": [
     {
       "id": "bethlehem-watch",
-      "title": "The Watch · 守夜",
-      "place": "Bethlehem · 伯利恒",
+      "title": "The Watch",
+      "place": "Bethlehem",
       "passage": "Luke 2:8–16",
       "reference": "LUK.2.8-LUK.2.16",
       "tag": "v0.2.0",
@@ -19,13 +19,12 @@
       "library": "The-Watch.blend",
       "download": "https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/The-Watch.blend",
       "checksum": "SHA256SUMS",
-      "rights": "RIGHTS.md",
-      "passage_zh": "路加福音 2:8–16"
+      "rights": "RIGHTS.md"
     },
     {
       "id": "egypt-gen41",
-      "title": "Years of Plenty and Famine · 丰年与饥年",
-      "place": "Egypt · 埃及",
+      "title": "Years of Plenty and Famine",
+      "place": "Egypt",
       "passage": "Genesis 41:47–57",
       "reference": "GEN.41.47-GEN.41.57",
       "tag": "egypt-v0.1.0",
@@ -37,8 +36,7 @@
       "count": 225,
       "download": "https://github.com/mujian0086/onebible-scene-kit/releases/download/egypt-v0.1.0/Egypt-Genesis41.zip",
       "checksum": "egypt/Egypt-Genesis41.zip.sha256",
-      "rights": "egypt/RIGHTS.md",
-      "passage_zh": "创世记 41:47–57"
+      "rights": "egypt/RIGHTS.md"
     }
   ]
 }

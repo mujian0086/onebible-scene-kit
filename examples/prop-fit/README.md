@@ -1,6 +1,6 @@
 # Prop Fit · OneBible Scene Kit
 
-[中文说明](README.zh-CN.md) · [Offline comparison](preview.html) · [Rights](RIGHTS.md) · [Measurements](results.json)
+[Offline comparison](preview.html) · [Rights](RIGHTS.md) · [Measurements](results.json)
 
 A replacement wall can sit on the exact same ground line and still raise the top by **35.71 mm**. On the simplified mesh the gap grows to **41.80 mm**. This small offline example checks both ends of a prop swap and catches contact hints that float after simplification.
 

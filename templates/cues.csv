@@ -1,13 +1,13 @@
-start_s,end_s,track,action,action_zh
-0.55,3.15,world,Sheep near the listener and a light breeze,近羊与微风
-6.40,10.50,body,Hold breath as the light changes,羊警觉后牧人短暂屏息
-10.50,27.10,speech,Announcement with pauses inspired by Luke 2.10-12,报信台词与静默
-29.625,30.750,world,One sheep breaks the quiet,羊叫打破静默
-30.875,32.650,speech,Companion suggests going to Bethlehem,同伴低声提议进伯利恒
-36.000,36.500,transition,Carry breathing across one hard cut,一次硬切并延续贴身呼吸
-36.080,57.500,foley,Match quiet steps to the path then slow,脚步随步态变化逐渐放慢
-36.080,80.000,music,Instrumental Silent Night enters softly and grows,平安夜器乐从进城开始逐渐加强
-57.500,59.250,world,One faint infant cue from the doorway,门边一次婴孩轻声
-59.250,70.000,body,Pause and turn slowly then stay outside,犹豫后侧身看向门内并停在门外
-70.000,72.000,picture,Frost gradually and introduce the verse,逐步磨砂并淡入经文
-72.000,80.000,picture,Hold the last frame under the verse,保留现场底图并读完经文
+start_s,end_s,track,action
+0.55,3.15,world,Sheep near the listener and a light breeze
+6.40,10.50,body,Hold breath as the light changes
+10.50,27.10,speech,Announcement with pauses inspired by Luke 2.10-12
+29.625,30.750,world,One sheep breaks the quiet
+30.875,32.650,speech,Companion suggests going to Bethlehem
+36.000,36.500,transition,Carry breathing across one hard cut
+36.080,57.500,foley,Match quiet steps to the path then slow
+36.080,80.000,music,Instrumental Silent Night enters softly and grows
+57.500,59.250,world,One faint infant cue from the doorway
+59.250,70.000,body,Pause and turn slowly then stay outside
+70.000,72.000,picture,Frost gradually and introduce the verse
+72.000,80.000,picture,Hold the last frame under the verse

@@ -5,13 +5,9 @@ from urllib.parse import quote
 from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
-WATCH = {'Clay jar':'陶罐','Draped':'麻布','Hand laid':'石墙','Hanging':'挂布','Hewn':'门柱',
-         'Joseph':'约瑟 人物','Ladder':'梯子','Lane':'小巷 路面','Lidded':'带盖篮子','Limestone':'马槽',
-         'Mary':'马利亚 玛利亚 人物','Oil':'油灯','Open':'篮子','Resting':'席子','Sample':'植被 石块 样本',
-         'Sheep':'羊','Street':'建筑 街道','Swaddled':'婴孩 人物','Threshold':'门槛','Water':'水壶',
-         'Weathered':'石墙','Wick':'灯芯','Wood bowl':'木碗','Worn':'旧布'}
+WATCH = {}
 EGYPT = {'JAR':'clay jar','GRA':'grain','SLO':'granary','TRE':'date palm','INK':'writing',
-         'TLS01':'ladder 梯子','TLS02':'basket','RB06':'basket','RB07':'basket','RB08':'wood bowl',
+         'TLS01':'ladder','TLS02':'basket','RB06':'basket','RB07':'basket','RB08':'wood bowl',
          'RB09':'wood bowl','RB10':'clay jar','FUR':'desk','BAG':'sack','ACT':'insert hands'}
 
 def records(packs):
@@ -33,9 +29,8 @@ def records(packs):
                 lib = r.get('library') or pack['library']
                 hints = {'bethlehem-watch':WATCH,'egypt-gen41':EGYPT}.get(pack['id'],{})
                 terms = ' '.join(v for k,v in hints.items() if name.startswith(k))
-                terms += ' ' + pack.get('passage_zh','')
                 yield dict(id=code, place=pack['place'], collection=name, library=lib,
-                           topic=' '.join([r.get('location') or r.get('theme',''), r.get('category',''), terms]).strip(),
+                           topic=' · '.join(dict.fromkeys(t for t in (r.get('location') or r.get('theme',''), r.get('category',''), terms) if t)),
                            passage=pack['passage'], reference=pack['reference'], release=pack['tag'], notes=r.get('description',''))
                 count += 1
         if count != pack['count']:

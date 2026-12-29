@@ -7,8 +7,7 @@ out=root/'docs/art/models'
 out.mkdir(exist_ok=True,parents=True)
 packs={n:p for p,ns in json.loads((root/'catalog/watch-packs.json').read_bytes()).items() for n in ns}
 files=json.loads((root/'catalog/gallery-files.json').read_bytes())
-cn={'Clay jar':'陶罐','Draped trough linen':'马槽垂布','Hand laid yard wall':'手砌院墙','Hanging cloth':'悬挂织物','Hewn door post':'木门柱','Joseph':'约瑟','Ladder':'木梯','Lane underfoot':'巷道路面','Lidded basket':'带盖编篮','Limestone feed trough':'石灰岩马槽','Mary':'马利亚','Oil lamp':'陶油灯','Open basket':'敞口编篮','Resting mat':'草席','Sheep':'绵羊','Street facade':'临街石墙','Swaddled baby':'襁褓中的婴孩','Threshold':'石门槛','Water flask':'水壶','Weathered courses':'风化石砌墙','Wick stone':'灯芯石','Wood bowl 1':'木碗甲','Wood bowl 2':'木碗乙','Worn undercloth':'旧衬布'}
-samples={'bark':'碎树皮','dry':'干树枝','grass':'野草','shrub':'灌木','stones':'碎石','boulder':'岩石'}
+samples=('bark','dry','grass','shrub','stones','boulder')
 en={}
 def names(prefix,s):
  for i,t in enumerate(s.split('|'),1):en[prefix+('%02d'%i)]=t
@@ -40,18 +39,16 @@ def info(r):
  if r['id'].startswith('beth'):
   k='W'+hashlib.sha1(n.encode()).hexdigest()[:9]
   stem=re.sub(r' \d+$','',n)
-  zh=cn.get(stem,'')+n[len(stem):]
   title=n;cat='prop'
   if n.startswith('Sample'):
    kind=next(t for t in samples if t in n)
    title=n[7:].replace('namaqualand_','').replace('_LOD0','').replace('_',' ').capitalize()
-   zh=samples[kind]+' '+n.split('_')[-1].upper()
    cat='nature' if kind in ('stones','boulder') else 'plant'
   elif stem in ('Mary','Joseph','Swaddled baby'):cat='people'
   elif stem=='Sheep':cat='animal'
   elif n.startswith(('Street','Hewn','Weathered','Hand laid','Threshold','Lane')):cat='arch'
-  return k,zh,title,cat,packs[n]
- k,zh=n.split('  ',1);lib=P(r['library']).name
+  return k,title,cat,packs[n]
+ k=n;lib=P(r['library']).name
  title=en.get(k);cat='prop'
  if k.startswith('BN'):
   i=int(k[2:4]);title=bank[i-1]+' '+k[4:]
@@ -62,17 +59,17 @@ def info(r):
  elif k.startswith(('PAL','FIG','TRE','REED')) or k in ['RB03','RB04','RB05','BAK03']:cat='plant'
  elif k in 'RB01 RB02 LAN01 LAN02 LAN05 NIL01 NIL02 NIL03 NIL04 NIL07 NIL08'.split():cat='nature'
  elif k.startswith(('ADM','ARC','HME','DST','SLO')) or k in 'BAK09 YRD01 YRD05 YRD07 YRD08 YRD09 YRD10 YRD11 YRD12 LAN03 LAN04 QUA01 QUA02 QUA03 QUA04 QUA08 QUA10 NIL05 NIL06'.split():cat='arch'
- return k,zh,title,cat,lib
+ return k,title,cat,lib
 rows=[];missing=[]
 for r in csv.DictReader((root/'catalog/library.csv').open(encoding='utf8')):
- k,zh,title,cat,lib=info(r)
- assert zh.strip() and title and lib in files,(k,zh,title)
+ k,title,cat,lib=info(r)
+ assert title and lib in files,(k,title)
  src=next((stage/sub/(k+'.jpg') for sub in ('revised','corrected','stills') if (stage/sub/(k+'.json')).exists()),None)
  if not src:missing.append(k);continue
  meta=json.loads(src.with_suffix('.json').read_bytes())
- assert meta['name']==r['collection']
+ assert meta['name']==r['collection'] or (r['id'].startswith('egypt-') and meta['name'].split()[0]==k)
  shutil.copyfile(src,out/src.name)
- rows.append(dict(k=k,z=zh,e=title,c=cat,p=int(not k.startswith('W')),name=r['collection'],lib=lib,note=r['notes'],frame=meta['frame']))
+ rows.append(dict(k=k,e=title,c=cat,p=int(not k.startswith('W')),name=r['collection'],lib=lib,note=r['notes'].split('. ',1)[-1],frame=meta['frame']))
 print(len(rows),'models',len(missing),'missing',missing[:7])
 assert len(set(r['k']for r in rows))==len(rows)
 if missing and '--partial' not in sys.argv: raise ValueError('Incomplete preview set')

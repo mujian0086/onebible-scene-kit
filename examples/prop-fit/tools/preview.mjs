@@ -24,9 +24,9 @@ function wall(i){
  }
  const old=n(330-a.box.max.y*335),top=n(330-b.box.max.y*335*item.scale)
  return `<section class="lod ${lod}">
- <div class="kpis"><div><small>Ground drift · 底面</small><b>${fmt(item.baseMm)} <em>mm</em></b></div>
- <div><small>Top drift · 顶面</small><b class="rust">+${fmt(item.topMm)} <em>mm</em></b></div>
- <div><small>Detail loss · 接点离面</small><b>${fmt(at('wall-detail',i).contactMm)} <em>mm</em></b></div></div>
+ <div class="kpis"><div><small>Ground drift</small><b>${fmt(item.baseMm)} <em>mm</em></b></div>
+ <div><small>Top drift</small><b class="rust">+${fmt(item.topMm)} <em>mm</em></b></div>
+ <div><small>Detail loss</small><b>${fmt(at('wall-detail',i).contactMm)} <em>mm</em></b></div></div>
  <svg viewBox="0 0 960 375" role="img" aria-label="Replacement wall against the previous top and ground planes">
  <text x="54" y="33">WALL B　/　${lod.toUpperCase()}　 ·　${item.triangles[1]} TRIANGLES</text>
  ${face(b,item.scale,'#487568')}
@@ -38,10 +38,10 @@ function wall(i){
  <text x="54" y="357">Y = 0　·　SHARED BASE</text></svg>
  <p>A → B　${item.triangles.join(' → ')} triangles　·　uniform scale ×${item.scale}　·　limit 10 mm</p></section>`
 }
-const body=`<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+const body=`<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
-<title>Prop Fit · 墙体换件检验</title><style>
+<title>Prop Fit · Wall replacement check</title><style>
 *{box-sizing:border-box}body{background:#f5f2e9;color:#172e2b;margin:0;font:16px/1.6 system-ui,sans-serif}
 main{max-width:1040px;margin:auto;padding:5vw 5vw 45px}header{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid;padding-bottom:12px;letter-spacing:.1em;font-size:12px}
 h1{font:normal clamp(32px,5vw,58px)/1.2 Georgia,serif;letter-spacing:-.035em;margin:35px 0 12px}
@@ -55,16 +55,16 @@ table{border-collapse:collapse;width:100%;text-align:right;font:15px/1.5 monospa
 @media(max-width:540px){h1{font-size:clamp(20px,6.95vw,31px)}small,em,table{font-size:11px}p{font-size:14px}header{font-size:10px}.kpis small{display:block;min-height:32px}}
 </style><main>
 <header><strong>ONEBIBLE　/　SCENE KIT</strong><span>PROP FIT　·　01</span></header>
-<h1>底面贴合，顶面还对得上吗？</h1>
-<p>把公开石墙 B 按墙 A 的占地等比缩放，底面中心对齐。虚线是 A 的最高点，红线是 B 的最高点。切换两档，看同一项替换如何改变墙顶和接点。</p>
-<input type="radio" id="near" name="lod" checked><label for="near">近档 Near</label>
-<input type="radio" id="far" name="lod"><label for="far">远档 Far</label>
+<h1>Same ground line. How far does the top move?</h1>
+<p>Wall B is scaled uniformly to fit the footprint of wall A. Their base centers coincide. The dashed line marks the top of A and the red line marks the top of B. Switch levels of detail to compare top drift and contact loss.</p>
+<input type="radio" id="near" name="lod" checked><label for="near">Near</label>
+<input type="radio" id="far" name="lod"><label for="far">Far</label>
 ${wall(0)}${wall(1)}
-<h2>逐例读数 · Results</h2>
-<p>单位为毫米。换件案例读顶面差，floating 还会报告底面偏移。接点案例读点到最近三角面的距离。两个墙体接点位于 A 的不同位置，单独测量，不是图中 B 的接点。</p>
+<h2>Results in millimeters</h2>
+<p>For swaps, compare the top heights. The floating case also checks ground drift. Contact cases measure the distance to the nearest triangle. The two wall contacts are measured separately at different points on A.</p>
 <table><thead><tr><th>Case</th><th>Near</th><th>Far</th><th>Result</th></tr></thead><tbody>
 ${rows.map(r=>'<tr><td>'+r.id+'</td>'+r.levels.map(l=>'<td>'+fmt(l.contactMm??l.topMm)+'</td>').join('')+'<td class="'+(r.pass?'':'rust')+'">'+(r.pass?'PASS':[...new Set(r.levels.flatMap(l=>l.reasons))].join('+'))+'</td></tr>').join('')}
 </tbody></table>
-<p>基准值为接点 1 mm、底面 0.1 mm、顶面 10 mm。FAIL 表示应当人工复看，符合预期的失败也是本示例的验收条件。图为正面三角网格投影，仅供检查尺度。</p>
+<p>Review any contact gap over 1 mm, ground drift over 0.1 mm or top drift over 10 mm. The tests include deliberate failures. The front projection shows the scale of the change.</p>
 <footer>Adapted from <a href="https://github.com/mujian0086/onebible-scene-kit">OneBible Scene Kit</a> · Stone-study · CC BY 4.0 · Geometry simplified and reprojected. See RIGHTS.md.</footer></main></html>`
 writeFileSync(new URL('../preview.html',import.meta.url),body+'\n')

@@ -1,20 +1,20 @@
 # OneBible · Scene Kit
 
-**[Open the visual library ↗](https://mujian0086.github.io/onebible-scene-kit/?lang=en) · [Our vision](https://mujian0086.github.io/onebible-scene-kit/?lang=en#about) · [Contributors](CONTRIBUTORS.md) · [Feedback and collaboration](https://mujian0086.github.io/onebible-scene-kit/?lang=en#contact)**
+**[Open the visual library ↗](https://mujian0086.github.io/onebible-scene-kit/) · [Our vision](https://mujian0086.github.io/onebible-scene-kit/#about) · [Contributors](CONTRIBUTORS.md) · [Feedback and collaboration](https://mujian0086.github.io/onebible-scene-kit/#contact)**
 
 We hope that reading and creating together will foster understanding and unity among churches. We come from a Protestant background and aim for a neutral presentation in the Bible reader and the filmmaking library. Catholics, Orthodox Christians, Protestants, Jewish communities and everyone interested are welcome to use these resources in their own way. Please tell us what we have overlooked. We will respond and make needed changes as promptly as we can.
 
-**[中文](README.zh-CN.md) · [Search 407 collections](catalog/library.csv) · [Downloads](https://github.com/mujian0086/onebible-scene-kit/releases) · [Filmmaking workflow](docs/workflow.md) · [Credits](RIGHTS.md)**
+**[Prop Fit example](examples/prop-fit/) · [Search 407 collections](catalog/library.csv) · [Downloads](https://github.com/mujian0086/onebible-scene-kit/releases) · [Filmmaking workflow](docs/workflow.md) · [Troubleshooting](docs/troubleshooting.md) · [Credits](RIGHTS.md)**
 
-OneBible brings together **Bible reading** and **cinematic visualization**. A reading app is planned. This repository is the filmmaking library, with editable Blender locations, props, cameras and production notes organized by passage.
+OneBible brings together **Bible reading** and **cinematic visualization**. [OneBible Illustrated](https://github.com/mujian0086/onebible-illustrated) is available for offline reading. This repository is the filmmaking library, with editable Blender locations, props, cameras and production notes organized by passage.
 
 | [Egypt · Genesis 41:47–57](egypt/README.md) | [Bethlehem · Luke 2:8–16](#the-watch) |
 | --- | --- |
 | [![A grain boat on the Nile](egypt/upriver.jpg)](egypt/README.md) | [![Moonlit Bethlehem](previews/1105.jpg)](#the-watch) |
 | One town in plenty and famine. 6 scenes, 14 libraries and 225 collections. | The shepherd’s route from field to shelter. 182 reusable collections and an animated camera. |
-| [**Egypt ZIP · 1.13 GB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/egypt-v0.1.0/Egypt-Genesis41.zip) · [Camera list](egypt/cameras.csv) · [Credits](egypt/RIGHTS.md) | [**The Watch · 695 MiB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/The-Watch.blend) · [Starter · 108 MiB](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/Starter.blend) |
+| [**Egypt ZIP · 1.12 GB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/egypt-v0.1.0/Egypt-Genesis41.zip) · [Camera list](egypt/cameras.csv) · [Credits](egypt/RIGHTS.md) | [**The Watch · 695 MiB**](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/The-Watch.blend) · [Starter · 108 MiB](https://github.com/mujian0086/onebible-scene-kit/releases/download/v0.2.0/Starter.blend) |
 
-**Find one prop.** Search the [combined index](catalog/library.csv) or open `Library.html` locally after [downloading the repository](https://github.com/mujian0086/onebible-scene-kit/archive/refs/heads/main.zip). Look up “clay jar” to compare both locations. Download the matching pack above. In Blender 5.3 choose **File → Append → the listed .blend → Collection**. Extract Egypt in full first. Counts include variants and repeated placements.
+**Find one prop.** Search the [combined index](catalog/library.csv) or open `Library.html` locally after [downloading the repository](https://github.com/mujian0086/onebible-scene-kit/archive/refs/heads/main.zip). Look up “clay jar” to compare both locations. Download the matching pack above. In Blender 5.3 choose **File → Append → the listed .blend → Collection**. Extract Egypt in full first. Search by ID prefix in the Egypt libraries and by full name in The Watch. Counts include variants and repeated placements.
 
 [How to add a location](CONTRIBUTING.md) · [Passage index for software](library.json) · [Egypt setup and previews](egypt/README.md)
 

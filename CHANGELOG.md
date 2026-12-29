@@ -18,5 +18,3 @@ The five stone pieces from the first feasibility pack correspond to the followin
 | Threshold | Threshold 01 |
 | Courtyard wall | Hand laid yard wall 01 |
 | Two low walls | Weathered courses 01 and 02 |
-
-旧版五件石作均可在整场中找到相应集合。本次保留场景里的材质和编辑关系，不重复计算旧版变体。发布授权状态见 [RIGHTS.md](RIGHTS.md)。

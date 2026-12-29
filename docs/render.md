@@ -1,12 +1,10 @@
-# From a downloaded kit to a checked movie / 从解压到交片
+# From a downloaded kit to a checked movie
 
 Use Blender **5.3.0**, Python 3.11 or 3.12 for post, and FFmpeg plus ffprobe with H.264 and AAC. The .blend files open without a Python install. Run commands from the extracted folder. Replace `blender` with its absolute executable path if needed. Keep outputs separate from the kit. On Windows use `& "…\blender.exe"` for a quoted executable.
 
-只看模型时直接打开 Blender 文件。命令行按包根目录执行，建议在独立 Python 环境安装后期依赖。请给每次改版使用单独的输出目录，笔记本和脚本不会替你购买算力。
-
 ## 1 · Verify before editing
 
-For the source checkout and five-piece study alone, run `python tools/verify.py --source-only`. The commands below require both large production files in `models/`. 仅校验仓库和五件模型时，添加 `--source-only`。整场测试需另备两个制作版工程。
+For the source checkout and five-piece study alone, run `python tools/verify.py --source-only`. The commands below require both large production files in `models/`.
 
 ```sh
 python tools/verify.py
@@ -23,8 +21,6 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 13 -P tools/e
 ```
 
 Choose a fresh output name. Quotes matter. Use names marked `piece` in [the index](../catalog/collections.csv). The tool appends editable local data, creates instances on a line 2.5 m apart and preserves their animation. Use the instance handle to place a prop. Large pieces may overlap, so export them separately. A group such as `B - Masonry` keeps the spatial relationship of many walls. Its pivot and dimensions cover the entire group. The 38 sheep share a field transform. Move the instance instead of editing that shared parent. Inside Blender, use File → Append → The-Watch.blend → Collection. Enable Instance Collections to respect placement offsets, or use the Asset Browser. Appending loose objects keeps their original world coordinates. The pasture is hundreds of metres from the lane.
-
-新建单件文件请使用上面的命令。移动名称带 move me 的空物体。需要修改子网格时，可通过 Outliner 的 Blender File 视图找到本地集合，或直接另存整场工程后编辑源集合。牧场变换供多只羊共用，切勿单独删除。整场按原机位布置，附近住宅、远山和遮挡物可能跨区服务，不宜按区域直接隐藏后出成片。
 
 ## 3 · Six-frame local proof
 
@@ -55,8 +51,6 @@ python tools/batch.py ../production --blender blender --require-gpu --full --sta
 ```
 
 First inspect a colour proof at production settings. For instance use `--start 1660 --end 1660` with `--full`. For the full range change the end to 1728. Rerun in the same folder to process the next missing frames. A call attempts one chunk of 48 by default. `--max-chunks` changes this limit. `--minutes` is a soft check between chunks, never a billing cap. Keep one writer per output folder. [Colab.ipynb](../Colab.ipynb) is an optional handoff with RUN and FULL disabled. Check the remote archive, storage and driver before renting. Stop the runtime manually. No remote run has been tested for this release.
-
-分批渲染先测开场、巷道、门口和最亮处。用实测最慢帧和冷启动估价，预计用量超过剩余额度就停。Drive 空间须另查。先查已有任务，断线后验收现有文件，再继续同一版本。不能在同一目录混合不同采样、脚本或设备后端。重做调色时用另一目录复制合格原始帧和摄影机 JSON，再运行新版调色。
 
 The production path uses 1920×1080 at 48 Cycles samples. `render.py` writes transparent RGBA plus camera JSON. Frames 1–864 use 8-bit PNG, the lane and shelter use 16-bit PNG. `grade.py` outputs numbered JPEGs. Keep all three per frame and `settings.json`. A stale, truncated or mismatched output should be isolated in a separate working directory. Never clear source assets to fix a cache error. The settings check tracks the scene, renderer, grade, backend, Blender version, width and samples. Independently record driver, Python package versions and hardware.
 

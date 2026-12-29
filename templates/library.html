@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OneBible · Scene Kit / 素材库</title>
+<title>OneBible · Scene Kit</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1140px;color:#252922;background:#f8f6ef;font:16px/1.55 system-ui,sans-serif}
 header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5em}header strong{letter-spacing:.17em}a{color:#385346;text-underline-offset:4px}
@@ -12,12 +12,12 @@ article{padding:.85em 0;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:.4e
 article b{white-space:pre-wrap}code{font:14px/1.6 monospace}article span{font-size:14px}
 @media(max-width:650px){article{grid-template-columns:1fr;gap:.1em}nav{grid-template-columns:1fr 1fr}nav b{display:block}img{aspect-ratio:1.65}small{font-size:12px}}
 </style>
-<header><strong>ONEBIBLE</strong><div><a href="README.md">Guide</a>　<a href="README.zh-CN.md">中文指南</a>　<a href="RIGHTS.md">Credits · 许可</a></div></header>
-<h1>Scene Kit · 影视素材库</h1>
+<header><strong>ONEBIBLE</strong><div><a href="README.md">Guide</a>　<a href="RIGHTS.md">Credits</a></div></header>
+<h1>Scene Kit</h1>
 <nav><!--cards--></nav>
-<p>Click a still to download its pack. In Blender, use File → Append → .blend → Collection.<br>点击图片下载对应素材包。埃及包请先完整解压。按下方文件名和集合名追加素材。</p>
-<section><input type="search" id="q" aria-label="Find assets 搜索素材" placeholder="Search · 试试 陶罐 / sheep / NAV02">
-<select id="place" aria-label="Location 地点"><option value="">All places · 全部地点</option></select><output id="count" aria-live="polite"></output></section>
+<p>Click a still to download its pack. In Blender, use File → Append → .blend → Collection.<br>Extract the entire Egypt ZIP. Use the ID prefix to find an Egypt collection.</p>
+<section><input type="search" id="q" aria-label="Find assets" placeholder="Search · clay jar / sheep / NAV02">
+<select id="place" aria-label="Location"><option value="">All places</option></select><output id="count" aria-live="polite"></output></section>
 <main></main>
 <script>
 const assets=/*data*/;

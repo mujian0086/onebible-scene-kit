@@ -1,6 +1,6 @@
 # Making a first-person biblical short
 
-[中文制作流程](01-制作流程.md) · [现场排障](02-现场排障.md) · [Render and delivery](render.md) · [Timeline cues](../templates/cues.csv)
+[First tests](production.md) · [Troubleshooting](troubleshooting.md) · [Handoff](../templates/handoff.md) · [Issues](../templates/issues.csv) · [Render and delivery](render.md) · [Timeline cues](../templates/cues.csv)
 
 ## What the viewer needs to understand
 
@@ -39,3 +39,5 @@ The [Nanolize workflow](https://github.com/NVlabs/nanolize/tree/main/nano-code2v
 ## How to contribute
 
 Provide a standalone collection, metre scale, base pivot, intended viewing distance, neutral preview, scene preview and a ledger row for every input. Include a before/after frame at the same time, the reproduction steps and any known limitations. Keep public examples free of personal paths and private notes. Record authorship and a redistribution grant before merging. For a public repository, keep scripts and docs in Git, distribute the large binary kit on a versioned release and publish its checksum beside it. See [GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) and [releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases).
+
+[Shot list](../templates/shots.csv) · [Sources](../templates/sources.csv) · [Retrospective](../templates/retrospective.md)

@@ -14,5 +14,3 @@ These measurements apply to the packaged scene, not every possible new camera an
 | Proof | Local NVIDIA OptiX, 640×360, 4 samples. Rendered and graded the six delivered stills. Re-running the approved proof settings reported zero remaining frames. |
 | Assembly | Six held images plus a newly synthesized timing track, ending with a softened hold and an English verse. FFmpeg decoded 1,920 frames in 80 s at 24 fps with H.264 and 48 kHz stereo AAC. Sample peak −18.2 dBFS. |
 | Outstanding | No full-resolution rerender, continuous animation verification, every-frame contact audit, cloud run, other-OS run or camera-by-camera historical validation. |
-
-完整工程通过八个时点的变换比对、六帧低采样出图和后期流程测试。182 个资产集合通过空文件批量追加及首帧定位检查，另有独立的 12 件入门文件。没有重算全片，未重新进行全程植被和衣物接触检查。请在新机位上单独检查可见范围、接地、失焦、光影、声画同步及授权。

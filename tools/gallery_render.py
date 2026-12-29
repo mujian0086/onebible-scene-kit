@@ -85,13 +85,18 @@ def shot(c,k):
  s.render.filepath=str(path)
  t=time.time();b.ops.render.render(write_still=True)
  print('SHOT',k,n,round(time.time()-t,2),[round(x,3) for x in ext],flush=True)
- path.with_suffix('.json').write_text(json.dumps(dict(name=n,size=list(ext),frame=s.frame_current,angle=dr),ensure_ascii=False),'utf8')
+ path.with_suffix('.json').write_text(json.dumps(dict(name=n if k.startswith('W') else k,size=list(ext),frame=s.frame_current,angle=dr),ensure_ascii=False),'utf8')
  b.data.objects.remove(inst,do_unlink=True)
 for lib,items in groups.items():
  b.ops.wm.read_factory_settings(use_empty=True)
  src=watch if lib=='The-Watch.blend' else str(P(egypt)/lib)
  with b.data.libraries.load(src,link=False) as (a,d):
-  d.collections=list(items)
+  lookup={}
+  for key in items:
+   matches=[n for n in a.collections if n==key or (lib!='The-Watch.blend' and n.split(' ',1)[0]==key)]
+   if len(matches)!=1:raise ValueError((lib,key,len(matches)))
+   lookup[matches[0]]=items[key]
+  d.collections=list(lookup)
  s=b.context.scene;s.render.engine='CYCLES';s.cycles.samples=3;s.cycles.use_denoising=True;s.cycles.max_bounces=3;s.cycles.transparent_max_bounces=8;s.cycles.use_adaptive_sampling=False
  s.render.resolution_x=560;s.render.resolution_y=420;s.render.resolution_percentage=100;s.render.image_settings.file_format='JPEG';s.render.image_settings.quality=91;s.render.use_stamp=False
  s.world=b.data.worlds.new('Studio');s.world.color=(.28,.30,.34)
@@ -109,7 +114,7 @@ for lib,items in groups.items():
  for pos,power in [((-3,-3,5),810),((2,3,3),460)]:
   b.ops.object.light_add(type='AREA');o=b.context.object;o.data.shape='DISK';lamps.append((o,pos,power))
  for c in d.collections:
-  try:shot(c,items[c.name])
+  try:shot(c,lookup[c.name])
   except Exception:
    traceback.print_exc()
    for ob in list(s.objects):
