@@ -32,13 +32,13 @@ details{padding:14px 0;border-block:1px solid var(--rule);font-size:14px}summary
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(275px,100%),1fr));gap:22px}
 article{border-radius:var(--md);box-shadow:var(--card);overflow-wrap:anywhere}
 article>div{padding:16px}article p{font-size:13px;margin:4px 0}article p:last-child{font:11px/1.65 var(--mono);margin:12px 0 0;color:var(--sub)}
-.look{position:relative;width:100%;padding:0;border:none;display:block;border-radius:var(--lg);overflow:hidden;background:var(--well)}
+.look{position:relative;width:100%;padding:0;border:none;display:block;border-radius:var(--lg);overflow:hidden;background:#f6f6f6}
 .look img{width:100%;display:block}article .look{border-radius:var(--md) var(--md) 0 0}article .look img{aspect-ratio:92/70;object-fit:contain}
 .look::after{content:"⤢";position:absolute;bottom:12px;right:12px;border-radius:50%;background:#fffe;font:19px/32px var(--ui);width:32px;box-shadow:var(--card)}
 .look:hover::after{color:white;background:var(--ink)}.look:hover img{transform:scale(1.025)}.look img{transition:transform .2s}
 body:has(dialog[open]){overflow:hidden}
 dialog{border:none;padding:0;max-width:none;width:min(96vw,1660px);max-height:95dvh;border-radius:var(--lg);color:inherit}
-dialog::backdrop{background:#161514b3}#large{display:block;width:100%;height:min(72dvh,62vw);object-fit:contain;background:var(--well)}
+dialog::backdrop{background:#161616b3}#large{display:block;width:100%;height:min(72dvh,62vw);object-fit:contain;background:#f6f6f6}
 .bar{padding:14px 20px;justify-content:space-between;gap:10px}.bar h2{font-size:18px;margin:0}.controls{gap:8px}.controls a{font-size:13px;margin-right:12px}
 @media(max-width:880px){header{grid-template-columns:1fr;gap:20px;padding:22px 0}.tools{display:grid;grid-template-columns:1fr 1fr}input{grid-column:1/-1}nav{gap:8px 16px;font-size:13px}nav a:first-child{width:100%}select,input{width:100%;padding:8px;font-size:14px}.bar{padding:12px}.controls{width:100%}.controls a{margin-right:auto}#large{height:auto;max-height:65dvh}}
 @media(max-width:500px){button{min-height:42px}.controls button{padding:8px 12px}.links{gap:10px}.grid{gap:18px}.controls a{font-size:12px}nav{gap:8px 12px}}
@@ -48,7 +48,7 @@ dialog::backdrop{background:#161514b3}#large{display:block;width:100%;height:min
 <p>Build a ship, furnish a courtyard or follow a stream into the hills. These 234 models serve ScrollBible, OneBible’s interactive scroll experience, and the film team. All have near and far meshes. The gate court set includes a middle level.</p>
 <a class="download" href="https://github.com/mujian0086/onebible-scene-kit/releases/download/scrollbible-models-v1.0.0/ScrollBible-Models-1.0.0.zip">Download all models · ZIP</a>
 <p class="links"><a download href="examples/SB05-ship.glb">Try the ship · GLB</a><a href="catalog.csv">Model index</a><a href="examples.csv">Examples</a></p></div>
-<button class="look" aria-label="View ship at full size"><img src="studio/SB05-ship.webp" alt="A merchant ship with a striped square sail and a steering oar"></button></header>
+<button class="look" aria-label="View ship at full size"><img src="studio/SB05-ship.webp?v=neutral1" alt="A merchant ship with a striped square sail and a steering oar"></button></header>
 <details><summary>How to use the files and credit OneBible</summary><p>The online previews use directional light, shadows and filmic tone mapping. The ZIP retains its original thumbnails. Extract the ZIP and open index.html. Import a GLB in Blender using File → Import → glTF 2.0. Search the Outliner for the ID below. Each collection is arranged as a display grid. Use the node’s mesh in local coordinates to position it in your scene. Keep the embedded texture and vertex colors together.</p><p>Dimensions describe the near mesh in meters. Check contacts and silhouettes when switching detail. The two couches share geometry, giving 233 distinct geometry pairs. The 18 examples reuse these parts. These are artistic interpretations. Seven of the 19 gate court models retain their near geometry at middle distance.</p><p>Credit OneBible, link to <a href="https://github.com/mujian0086/onebible-scene-kit/releases/tag/scrollbible-models-v1.0.0">the source</a> and <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and describe your changes.</p></details>
 <section><h2>Browse the library</h2><p>Open a preview for a closer look. The ZIP contains all the GLB files.</p>
 <div class="tools"><input type="search" aria-label="Search" id="q" placeholder="Search for a chariot, cedar or SB03-01"><select id="group" aria-label="Collection"><option value="">All collections</option></select><select id="kind" aria-label="Type"><option value="">Models and examples</option><option value="model">Models</option><option value="example">Examples</option></select><button id="clear">Reset</button><output id="count" aria-live="polite"></output></div>
@@ -74,7 +74,7 @@ function render(){
  const numbers=x.file?x.instances+' placements · '+x.models+' model IDs':[x.width_m,x.height_m,x.depth_m].map(v=>Number(v).toFixed(2)).join(' × ')+' m · '+x.far_triangles+' / '+x.near_triangles+' tris (far / near)'
  const files=x.file?[x.file]:[x.near,x.mid,x.far].filter(Boolean)
  const links=files.map(f=>f==='examples/SB05-ship.glb'?'<a download href="'+f+'">'+f.split('/')[1]+'</a>':f.split('/')[1]).join(' · ')
- return '<article data-id="'+x.id+'"><button class="look" aria-label="Enlarge '+x.name+'"><img loading="lazy"  src="studio/'+x.id+'.webp" alt="'+x.name+'"></button><div><small>'+x.id+' · '+(x.file?'ASSEMBLY':'MODEL')+'</small><h3>'+x.name+'</h3><p>'+x.collection+'</p><p>'+numbers+'</p><p>'+links+'</p></div></article>'
+ return '<article data-id="'+x.id+'"><button class="look" aria-label="Enlarge '+x.name+'"><img loading="lazy"  src="studio/'+x.id+'.webp?v=neutral1" alt="'+x.name+'"></button><div><small>'+x.id+' · '+(x.file?'ASSEMBLY':'MODEL')+'</small><h3>'+x.name+'</h3><p>'+x.collection+'</p><p>'+numbers+'</p><p>'+links+'</p></div></article>'
  }).join('')
 }
 q.oninput=kind.onchange=group.onchange=render
@@ -88,7 +88,7 @@ function show(i){
  get('label').textContent=x.name
  get('number').textContent=x.id+' · '+x.collection+' · '+(current+1)+' / '+slides.length
  get('prev').hidden=get('next').hidden=slides.length===1
- photo.src=get('full').href='studio/'+x.id+'.webp'
+ photo.src=get('full').href='studio/'+x.id+'.webp?v=neutral1'
  photo.alt=x.name
  if(!box.open)box.showModal()
 }
