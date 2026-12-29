@@ -1,0 +1,19 @@
+{
+  "units": "m",
+  "up": "Y",
+  "near": "../models/near.glb",
+  "far": "../models/far.glb",
+  "limitsMm": {
+    "contact": 1,
+    "base": 0.1,
+    "top": 10
+  },
+  "contact": {
+    "node": "Handle",
+    "pointM": [
+      0,
+      0.1,
+      0
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "units": "m",
+  "up": "Y",
+  "near": "../models/near.glb",
+  "far": "../models/far.glb",
+  "limitsMm": {
+    "contact": 1,
+    "base": 0.1,
+    "top": 10
+  },
+  "swap": {
+    "before": "Base",
+    "after": "Tall",
+    "mode": "footprint"
+  }
+}

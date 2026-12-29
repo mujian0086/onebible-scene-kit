@@ -1,0 +1,262 @@
+[
+  {
+    "id": "axis",
+    "pass": false,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": 12,
+        "contactMm": 9.5,
+        "proposedPointM": [
+          0,
+          0.1,
+          -0.0095
+        ],
+        "proposedMm": 0,
+        "reasons": [
+          "CONTACT"
+        ]
+      },
+      {
+        "lod": "far",
+        "triangles": 12,
+        "contactMm": 9,
+        "proposedPointM": [
+          0,
+          0.1,
+          -0.0095
+        ],
+        "proposedMm": 0.5,
+        "reasons": [
+          "CONTACT"
+        ]
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "surface",
+    "pass": true,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": 12,
+        "contactMm": 0,
+        "proposedPointM": [
+          0,
+          0.1,
+          0.0095
+        ],
+        "proposedMm": 0,
+        "reasons": []
+      },
+      {
+        "lod": "far",
+        "triangles": 12,
+        "contactMm": 0.5,
+        "proposedPointM": [
+          0,
+          0.1,
+          0.0095
+        ],
+        "proposedMm": 0.5,
+        "reasons": []
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "match",
+    "pass": true,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": [
+          12,
+          12
+        ],
+        "scale": 0.5,
+        "baseMm": 0,
+        "topMm": 0,
+        "reasons": []
+      },
+      {
+        "lod": "far",
+        "triangles": [
+          12,
+          12
+        ],
+        "scale": 0.5,
+        "baseMm": 0,
+        "topMm": 0,
+        "reasons": []
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "tall",
+    "pass": false,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": [
+          12,
+          12
+        ],
+        "scale": 0.5,
+        "baseMm": 0,
+        "topMm": 39.999992,
+        "reasons": [
+          "TOP"
+        ]
+      },
+      {
+        "lod": "far",
+        "triangles": [
+          12,
+          12
+        ],
+        "scale": 0.5,
+        "baseMm": 0,
+        "topMm": 39.999992,
+        "reasons": [
+          "TOP"
+        ]
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "floating",
+    "pass": false,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": [
+          12,
+          12
+        ],
+        "scale": 1,
+        "baseMm": 12,
+        "topMm": 11.999995,
+        "reasons": [
+          "BASE",
+          "TOP"
+        ]
+      },
+      {
+        "lod": "far",
+        "triangles": [
+          12,
+          12
+        ],
+        "scale": 1,
+        "baseMm": 12,
+        "topMm": 11.999995,
+        "reasons": [
+          "BASE",
+          "TOP"
+        ]
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "wall",
+    "pass": false,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": [
+          2188,
+          1860
+        ],
+        "scale": 1.01517,
+        "baseMm": 0,
+        "topMm": 35.714269,
+        "reasons": [
+          "TOP"
+        ]
+      },
+      {
+        "lod": "far",
+        "triangles": [
+          764,
+          650
+        ],
+        "scale": 1.018652,
+        "baseMm": 0,
+        "topMm": 41.802906,
+        "reasons": [
+          "TOP"
+        ]
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "wall-detail",
+    "pass": false,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": 2188,
+        "contactMm": 0,
+        "proposedPointM": [
+          -0.023833,
+          0.661026,
+          0.09235
+        ],
+        "proposedMm": 0.000517,
+        "reasons": []
+      },
+      {
+        "lod": "far",
+        "triangles": 764,
+        "contactMm": 20.490517,
+        "proposedPointM": [
+          -0.023833,
+          0.661026,
+          0.09235
+        ],
+        "proposedMm": 20.491005,
+        "reasons": [
+          "CONTACT"
+        ]
+      }
+    ],
+    "asExpected": true
+  },
+  {
+    "id": "wall-stable",
+    "pass": true,
+    "levels": [
+      {
+        "lod": "near",
+        "triangles": 2188,
+        "contactMm": 0,
+        "proposedPointM": [
+          -0.028562,
+          0.562288,
+          0.092688
+        ],
+        "proposedMm": 0.000394,
+        "reasons": []
+      },
+      {
+        "lod": "far",
+        "triangles": 764,
+        "contactMm": 0.132976,
+        "proposedPointM": [
+          -0.028562,
+          0.562288,
+          0.092688
+        ],
+        "proposedMm": 0.132708,
+        "reasons": []
+      }
+    ],
+    "asExpected": true
+  }
+]

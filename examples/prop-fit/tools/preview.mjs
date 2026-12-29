@@ -1,0 +1,70 @@
+// Regenerate from the redistributable GLBs. Output is self-contained, script-free HTML.
+import {readFileSync,writeFileSync} from 'node:fs'
+import {demo} from '../check.mjs'
+import {readMesh} from '../mesh.mjs'
+const rows=demo()
+const at=(id,i)=>rows.find(r=>r.id===id).levels[i]
+const fmt=n=>Number(n).toFixed(2)
+const n=x=>+x.toFixed(1)
+function wall(i){
+ const lod=i?'far':'near'
+ const bytes=readFileSync(new URL('../models/'+lod+'.glb',import.meta.url))
+ const item=at('wall',i)
+ const a=readMesh(bytes,'WallBaseA'),b=readMesh(bytes,'WallBaseB')
+ const face=(mesh,scale,ink)=>{
+   const {points,indices}=mesh
+   const d=[]
+   for(let j=0;j<indices.length;j+=3){
+     const tri=[0,1,2].map(k=>points[indices[j+k]])
+     const [u,v,w]=tri
+     if ((v.x-u.x)*(w.y-u.y)-(v.y-u.y)*(w.x-u.x)<=0) continue
+     d.push('M'+tri.map(p=>n(432+scale*335*p.x)+','+n(330-scale*335*p.y)).join('L')+'Z')
+   }
+   return '<path fill="'+ink+'" stroke="#fffaf0" stroke-opacity=".36" stroke-width=".65" d="'+d.join('')+'"/>'
+ }
+ const old=n(330-a.box.max.y*335),top=n(330-b.box.max.y*335*item.scale)
+ return `<section class="lod ${lod}">
+ <div class="kpis"><div><small>Ground drift · 底面</small><b>${fmt(item.baseMm)} <em>mm</em></b></div>
+ <div><small>Top drift · 顶面</small><b class="rust">+${fmt(item.topMm)} <em>mm</em></b></div>
+ <div><small>Detail loss · 接点离面</small><b>${fmt(at('wall-detail',i).contactMm)} <em>mm</em></b></div></div>
+ <svg viewBox="0 0 960 375" role="img" aria-label="Replacement wall against the previous top and ground planes">
+ <text x="54" y="33">WALL B　/　${lod.toUpperCase()}　 ·　${item.triangles[1]} TRIANGLES</text>
+ ${face(b,item.scale,'#487568')}
+ <path d="M44 330H910" stroke="#24463d" stroke-width="2"/>
+ <path d="M44 ${old}H842" stroke="#172927" stroke-dasharray="7 5" stroke-width="2"/>
+ <path d="M44 ${top}H858" stroke="#b33e1c" stroke-width="2.5"/>
+ <path d="M836 ${top}V${old}M828 ${old}H844M828 ${top}H844" stroke="#b33e1c" stroke-width="2"/>
+ <text x="849" y="${top-13}" fill="#b33e1c">B</text><text x="849" y="${old+24}">A</text>
+ <text x="54" y="357">Y = 0　·　SHARED BASE</text></svg>
+ <p>A → B　${item.triangles.join(' → ')} triangles　·　uniform scale ×${item.scale}　·　limit 10 mm</p></section>`
+}
+const body=`<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Prop Fit · 墙体换件检验</title><style>
+*{box-sizing:border-box}body{background:#f5f2e9;color:#172e2b;margin:0;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:5vw 5vw 45px}header{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid;padding-bottom:12px;letter-spacing:.1em;font-size:12px}
+h1{font:normal clamp(32px,5vw,58px)/1.2 Georgia,serif;letter-spacing:-.035em;margin:35px 0 12px}
+p{color:#415c55;max-width:80ch;margin:8px 0 22px}.rust{color:#aa381b}
+input{position:absolute;opacity:0}label{display:inline-block;padding:8px 21px;border:1px solid #285f55;cursor:pointer;margin-bottom:16px}
+input:checked+label{background:#1c5047;color:white}input:focus-visible+label{outline:3px solid #ae3e1e}
+#far:checked~.near,#near:checked~.far{display:none}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.kpis>div{border-top:1px solid #82938b;padding-top:10px}b{display:block;font-size:clamp(19px,4vw,36px);font-variant-numeric:tabular-nums}em,small{font:normal 13px system-ui}
+svg{display:block;width:100%;background:#ede8da;margin-top:16px;font:16px monospace}
+table{border-collapse:collapse;width:100%;text-align:right;font:15px/1.5 monospace}td,th{padding:10px 0;border-bottom:1px solid #c6cbbf}td:first-child,th:first-child{text-align:left}small{color:#42635c}footer{margin-top:35px;font-size:13px}a{color:inherit}
+@media(max-width:540px){h1{font-size:clamp(20px,6.95vw,31px)}small,em,table{font-size:11px}p{font-size:14px}header{font-size:10px}.kpis small{display:block;min-height:32px}}
+</style><main>
+<header><strong>ONEBIBLE　/　SCENE KIT</strong><span>PROP FIT　·　01</span></header>
+<h1>底面贴合，顶面还对得上吗？</h1>
+<p>把公开石墙 B 按墙 A 的占地等比缩放，底面中心对齐。虚线是 A 的最高点，红线是 B 的最高点。切换两档，看同一项替换如何改变墙顶和接点。</p>
+<input type="radio" id="near" name="lod" checked><label for="near">近档 Near</label>
+<input type="radio" id="far" name="lod"><label for="far">远档 Far</label>
+${wall(0)}${wall(1)}
+<h2>逐例读数 · Results</h2>
+<p>单位为毫米。换件案例读顶面差，floating 还会报告底面偏移。接点案例读点到最近三角面的距离。两个墙体接点位于 A 的不同位置，单独测量，不是图中 B 的接点。</p>
+<table><thead><tr><th>Case</th><th>Near</th><th>Far</th><th>Result</th></tr></thead><tbody>
+${rows.map(r=>'<tr><td>'+r.id+'</td>'+r.levels.map(l=>'<td>'+fmt(l.contactMm??l.topMm)+'</td>').join('')+'<td class="'+(r.pass?'':'rust')+'">'+(r.pass?'PASS':[...new Set(r.levels.flatMap(l=>l.reasons))].join('+'))+'</td></tr>').join('')}
+</tbody></table>
+<p>基准值为接点 1 mm、底面 0.1 mm、顶面 10 mm。FAIL 表示应当人工复看，符合预期的失败也是本示例的验收条件。图为正面三角网格投影，仅供检查尺度。</p>
+<footer>Adapted from <a href="https://github.com/mujian0086/onebible-scene-kit">OneBible Scene Kit</a> · Stone-study · CC BY 4.0 · Geometry simplified and reprojected. See RIGHTS.md.</footer></main></html>`
+writeFileSync(new URL('../preview.html',import.meta.url),body+'\n')

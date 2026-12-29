@@ -1,0 +1,19 @@
+{
+  "units": "m",
+  "up": "Y",
+  "near": "../models/near.glb",
+  "far": "../models/far.glb",
+  "limitsMm": {
+    "contact": 1,
+    "base": 0.1,
+    "top": 10
+  },
+  "contact": {
+    "node": "WallBaseA",
+    "pointM": [
+      -0.023833155632019043,
+      0.6610255241394043,
+      0.09234985709190369
+    ]
+  }
+}
