@@ -2,15 +2,25 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OneBible · Scene Kit</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1140px;color:#252922;background:#f8f6ef;font:16px/1.55 system-ui,sans-serif}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5em}header strong{letter-spacing:.17em}a{color:#385346;text-underline-offset:4px}
-h1{font:normal clamp(32px,5vw,60px)/1.2 Georgia,serif;margin:.55em 0}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.2em}
-nav a{text-decoration:none}nav a:hover b{text-decoration:underline}img{display:block;width:100%;aspect-ratio:2.65;object-fit:cover;margin-bottom:.55em;border-radius:3px}small{display:block;color:#575d53}
-section{position:sticky;top:0;background:#f8f6ef;padding:1em 0 .75em;border-bottom:2px solid #204235;display:flex;align-items:center;gap:.6em;flex-wrap:wrap}
-input,select{color:inherit;font:inherit;padding:.6em;background:white;border:1px solid #acb2a9;border-radius:4px;max-width:100%}input{flex:1;min-width:min(16em,100%)}output{font-weight:600}
-article{padding:.85em 0;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:.4em;overflow-wrap:anywhere;border-bottom:1px solid #cfd0c6}
+:root{
+ --paper:#fff;--ink:#161514;--sub:#57534e;--dim:#96918a;--well:#f6f5f2;--over:#f3f2ee;--rule:#eceae5;--edge:#dbd8d1;
+ --ui:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;--mono:"Cascadia Mono",ui-monospace,monospace;
+ --card:0 0 0 1px rgb(22 21 20 / 5%),0 1px 3px rgb(22 21 20 / 6%),0 6px 16px rgb(22 21 20 / 5%);
+ --sm:10px;--md:14px;--lg:20px;--pill:999px
+}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+*{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1140px;color:#161514;background:#ffffff;font:15px/1.6 var(--ui)}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5em}header strong{letter-spacing:.17em}a{color:#161514;text-underline-offset:4px}
+h1{font:650 clamp(32px,5vw,60px)/1.2 var(--ui);margin:.55em 0}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.2em}
+nav a{text-decoration:none}nav a:hover b{text-decoration:underline}img{display:block;width:100%;aspect-ratio:2.65;object-fit:cover;margin-bottom:.55em;border-radius:3px}small{display:block;color:#57534e}
+section{position:sticky;top:0;background:#ffffff;padding:1em 0 .75em;border-bottom:2px solid #161514;display:flex;align-items:center;gap:.6em;flex-wrap:wrap}
+input,select{color:inherit;font:inherit;padding:.6em;background:white;border:1px solid #dbd8d1;border-radius:4px;max-width:100%}input{flex:1;min-width:min(16em,100%)}output{font-weight:600}
+article{padding:.85em 0;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:.4em;overflow-wrap:anywhere;border-bottom:1px solid #eceae5}
 article b{white-space:pre-wrap}code{font:14px/1.6 monospace}article span{font-size:14px}
 @media(max-width:650px){article{grid-template-columns:1fr;gap:.1em}nav{grid-template-columns:1fr 1fr}nav b{display:block}img{aspect-ratio:1.65}small{font-size:12px}}
+input,select,img,svg{border-radius:var(--sm)}label{border-radius:var(--pill)}a{text-underline-offset:4px}h1{letter-spacing:-.035em}
 </style>
 <header><strong>ONEBIBLE</strong><div><a href="README.md">Guide</a>　<a href="RIGHTS.md">Credits</a></div></header>
 <h1>Scene Kit</h1>

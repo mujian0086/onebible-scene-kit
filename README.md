@@ -4,7 +4,7 @@
 
 ScrollBible is the interactive scroll experience within OneBible. Its film and scroll artists share this library. Browse [234 model IDs with near and far meshes](docs/scrollbible/), including a pair of color variants, and 18 assembled examples. The earlier 407 Blender collections remain available below.
 
-[![Merchant vessel assembled from the ScrollBible seafaring collection](docs/scrollbible/images/SB05-ship.jpg)](https://mujian0086.github.io/onebible-scene-kit/scrollbible/)
+[![Merchant vessel assembled from the ScrollBible seafaring collection](docs/scrollbible/studio/SB05-ship.webp)](https://mujian0086.github.io/onebible-scene-kit/scrollbible/)
 
 **[Open the visual library ↗](https://mujian0086.github.io/onebible-scene-kit/) · [Our vision](https://mujian0086.github.io/onebible-scene-kit/#about) · [Contributors](CONTRIBUTORS.md) · [Feedback and collaboration](https://mujian0086.github.io/onebible-scene-kit/#contact)**
 

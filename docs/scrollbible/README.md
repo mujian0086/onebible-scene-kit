@@ -4,7 +4,9 @@
 
 **ScrollBible** is OneBible’s interactive scroll experience. This library shares the film team’s scene models with artists building scrolls, films and real-time scenes. The [earlier Blender collections](https://mujian0086.github.io/onebible-scene-kit/) remain available separately.
 
-![An assembled merchant vessel](images/SB05-ship.jpg)
+Open a gallery image to see a larger render. Use the arrow keys to compare filtered results. These web previews use the original GLBs with directional lighting, shadows and filmic tone mapping. The versioned ZIP retains the original thumbnails.
+
+![An assembled merchant vessel](studio/SB05-ship.webp)
 
 ## Try a model
 

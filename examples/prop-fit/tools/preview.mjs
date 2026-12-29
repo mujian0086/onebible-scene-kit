@@ -20,7 +20,7 @@ function wall(i){
      if ((v.x-u.x)*(w.y-u.y)-(v.y-u.y)*(w.x-u.x)<=0) continue
      d.push('M'+tri.map(p=>n(432+scale*335*p.x)+','+n(330-scale*335*p.y)).join('L')+'Z')
    }
-   return '<path fill="'+ink+'" stroke="#fffaf0" stroke-opacity=".36" stroke-width=".65" d="'+d.join('')+'"/>'
+   return '<path fill="'+ink+'" stroke="#ffffff" stroke-opacity=".36" stroke-width=".65" d="'+d.join('')+'"/>'
  }
  const old=n(330-a.box.max.y*335),top=n(330-b.box.max.y*335*item.scale)
  return `<section class="lod ${lod}">
@@ -29,9 +29,9 @@ function wall(i){
  <div><small>Detail loss</small><b>${fmt(at('wall-detail',i).contactMm)} <em>mm</em></b></div></div>
  <svg viewBox="0 0 960 375" role="img" aria-label="Replacement wall against the previous top and ground planes">
  <text x="54" y="33">WALL B　/　${lod.toUpperCase()}　 ·　${item.triangles[1]} TRIANGLES</text>
- ${face(b,item.scale,'#487568')}
- <path d="M44 330H910" stroke="#24463d" stroke-width="2"/>
- <path d="M44 ${old}H842" stroke="#172927" stroke-dasharray="7 5" stroke-width="2"/>
+ ${face(b,item.scale,'#797674')}
+ <path d="M44 330H910" stroke="#161514" stroke-width="2"/>
+ <path d="M44 ${old}H842" stroke="#161514" stroke-dasharray="7 5" stroke-width="2"/>
  <path d="M44 ${top}H858" stroke="#b33e1c" stroke-width="2.5"/>
  <path d="M836 ${top}V${old}M828 ${old}H844M828 ${top}H844" stroke="#b33e1c" stroke-width="2"/>
  <text x="849" y="${top-13}" fill="#b33e1c">B</text><text x="849" y="${old+24}">A</text>
@@ -42,17 +42,28 @@ const body=`<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
 <title>Prop Fit · Wall replacement check</title><style>
-*{box-sizing:border-box}body{background:#f5f2e9;color:#172e2b;margin:0;font:16px/1.6 system-ui,sans-serif}
+:root{
+ --paper:#fff;--ink:#161514;--sub:#57534e;--dim:#96918a;--well:#f6f5f2;--over:#f3f2ee;--rule:#eceae5;--edge:#dbd8d1;
+ --ui:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;--mono:"Cascadia Mono",ui-monospace,monospace;
+ --card:0 0 0 1px rgb(22 21 20 / 5%),0 1px 3px rgb(22 21 20 / 6%),0 6px 16px rgb(22 21 20 / 5%);
+ --sm:10px;--md:14px;--lg:20px;--pill:999px
+}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+*{box-sizing:border-box}body{background:#ffffff;color:#161514;margin:0;font:15px/1.6 var(--ui)}
 main{max-width:1040px;margin:auto;padding:5vw 5vw 45px}header{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid;padding-bottom:12px;letter-spacing:.1em;font-size:12px}
-h1{font:normal clamp(32px,5vw,58px)/1.2 Georgia,serif;letter-spacing:-.035em;margin:35px 0 12px}
-p{color:#415c55;max-width:80ch;margin:8px 0 22px}.rust{color:#aa381b}
-input{position:absolute;opacity:0}label{display:inline-block;padding:8px 21px;border:1px solid #285f55;cursor:pointer;margin-bottom:16px}
-input:checked+label{background:#1c5047;color:white}input:focus-visible+label{outline:3px solid #ae3e1e}
+h1{font:650 clamp(32px,5vw,58px)/1.2 var(--ui);letter-spacing:-.035em;margin:35px 0 12px}
+p{color:#57534e;max-width:80ch;margin:8px 0 22px}.rust{color:#aa381b}
+input{position:absolute;opacity:0}label{display:inline-block;padding:8px 21px;border:1px solid #161514;cursor:pointer;margin-bottom:16px}
+input:checked+label{background:#161514;color:white}input:focus-visible+label{outline:3px solid #161514}
 #far:checked~.near,#near:checked~.far{display:none}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.kpis>div{border-top:1px solid #82938b;padding-top:10px}b{display:block;font-size:clamp(19px,4vw,36px);font-variant-numeric:tabular-nums}em,small{font:normal 13px system-ui}
-svg{display:block;width:100%;background:#ede8da;margin-top:16px;font:16px monospace}
-table{border-collapse:collapse;width:100%;text-align:right;font:15px/1.5 monospace}td,th{padding:10px 0;border-bottom:1px solid #c6cbbf}td:first-child,th:first-child{text-align:left}small{color:#42635c}footer{margin-top:35px;font-size:13px}a{color:inherit}
+.kpis>div{border-top:1px solid #dbd8d1;padding-top:10px}b{display:block;font-size:clamp(19px,4vw,36px);font-variant-numeric:tabular-nums}em,small{font:normal 13px system-ui}
+svg{display:block;width:100%;background:#f6f5f2;margin-top:16px;font:16px monospace}
+table{border-collapse:collapse;width:100%;text-align:right;font:15px/1.5 monospace}td,th{padding:10px 0;border-bottom:1px solid #eceae5}td:first-child,th:first-child{text-align:left}small{color:#57534e}footer{margin-top:35px;font-size:13px}a{color:inherit}
 @media(max-width:540px){h1{font-size:clamp(20px,6.95vw,31px)}small,em,table{font-size:11px}p{font-size:14px}header{font-size:10px}.kpis small{display:block;min-height:32px}}
+input,select,img,svg{border-radius:var(--sm)}label{border-radius:var(--pill)}a{text-underline-offset:4px}h1{letter-spacing:-.035em}
+label{font:600 13px/1.5 var(--ui)}
 </style><main>
 <header><strong>ONEBIBLE　/　SCENE KIT</strong><span>PROP FIT　·　01</span></header>
 <h1>Same ground line. How far does the top move?</h1>
